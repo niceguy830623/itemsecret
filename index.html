@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>물건의 비밀 | 알고 보면 사게 되는 세상 모든 물건의 비밀</title>
+<meta name="description" content="광고 없이, 실제로 써 보고 남는 물건만. 물건의 비밀이 하나씩 골라 담는 모바일 큐레이션. 1호는 삶아도 쉰내 안 나는 천연 셀룰로오스 행주입니다.">
+<meta name="theme-color" content="#0A111E">
+<link rel="canonical" href="https://niceguy830623.github.io/itemsecret/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="물건의 비밀">
+<meta property="og:title" content="물건의 비밀 | 알고 보면 사게 되는 세상 모든 물건의 비밀">
+<meta property="og:description" content="1호 · 삶아도 쉰내 안 나는 천연 셀룰로오스 행주 (스웨덴 행주) — 물기 15배 흡수 · 마르면 돌처럼 굳어 세균 번식 0%">
+<meta property="og:url" content="https://niceguy830623.github.io/itemsecret/">
+<meta property="og:image" content="https://niceguy830623.github.io/itemsecret/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://niceguy830623.github.io/itemsecret/img/og.png">
+
+<link rel="icon" href="./favicon.png" sizes="64x64">
+<link rel="apple-touch-icon" href="./apple-touch-icon.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+
+<style>
+  :root{
+    --ink:#0A111E;
+    --ink-2:#0D1524;
+    --card:#121B2C;
+    --card-2:#0E1626;
+    --gold:#D4AF6A;
+    --gold-soft:#E8CE99;
+    --text:#F3F5F9;
+    --muted:#98A2B3;
+    --line:rgba(212,175,106,.22);
+    --naver:#03C75A;
+    --radius:20px;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,system-ui,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+    color:var(--text);
+    background:
+      radial-gradient(120% 70% at 50% -10%, #17233A 0%, rgba(23,35,58,0) 62%),
+      linear-gradient(180deg,#0A111E 0%,#0A111E 55%,#080D17 100%);
+    background-attachment:fixed;
+    line-height:1.6;
+    word-break:keep-all;
+    padding-bottom:calc(84px + env(safe-area-inset-bottom));
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:640px;margin:0 auto;padding:0 18px}
+
+  /* ── 헤더 ───────────────────────────── */
+  header{padding:38px 0 26px;text-align:center}
+  .mark{width:62px;height:62px;margin:0 auto 14px;display:block}
+  .wordmark{
+    margin:0;font-size:25px;font-weight:800;letter-spacing:-.02em;
+    color:#fff;
+  }
+  .wordmark span{color:var(--gold)}
+  .latin{
+    margin:7px 0 0;font-size:10.5px;font-weight:600;letter-spacing:.32em;
+    color:var(--gold);text-transform:uppercase;
+  }
+  .slogan{
+    margin:16px auto 0;max-width:22em;
+    font-size:13.5px;font-weight:500;color:var(--muted);letter-spacing:-.01em;
+  }
+  .rule{
+    width:34px;height:2px;margin:22px auto 0;border-radius:2px;
+    background:linear-gradient(90deg,rgba(212,175,106,0),var(--gold),rgba(212,175,106,0));
+  }
+
+  /* ── 섹션 라벨 ───────────────────────── */
+  .section-head{
+    display:flex;align-items:center;gap:10px;
+    margin:30px 2px 14px;
+    font-size:11.5px;font-weight:700;letter-spacing:.18em;color:rgba(212,175,106,.85);
+  }
+  .section-head::after{
+    content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--line),rgba(212,175,106,0));
+  }
+
+  /* ── 상품 카드 ───────────────────────── */
+  .card{
+    position:relative;
+    border-radius:var(--radius);
+    background:linear-gradient(180deg,var(--card) 0%,var(--card-2) 100%);
+    border:1px solid rgba(212,175,106,.18);
+    box-shadow:0 18px 44px rgba(0,0,0,.45), inset 0 1px 0 rgba(255,255,255,.04);
+    overflow:hidden;
+  }
+  .shot{position:relative;aspect-ratio:4/3;overflow:hidden;background:#0B1220}
+  .shot img{width:100%;height:100%;object-fit:cover;display:block}
+  .shot::after{
+    content:"";position:absolute;inset:0;
+    background:linear-gradient(180deg,rgba(10,17,30,.10) 0%,rgba(10,17,30,0) 38%,rgba(14,22,38,.92) 100%);
+  }
+  .badge{
+    position:absolute;left:14px;top:14px;z-index:2;
+    display:inline-flex;align-items:center;gap:6px;
+    padding:7px 12px;border-radius:999px;
+    background:rgba(8,13,23,.72);border:1px solid rgba(212,175,106,.5);
+    -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
+    font-size:11.5px;font-weight:700;letter-spacing:.04em;color:var(--gold-soft);
+  }
+  .badge b{font-weight:800;color:var(--gold);font-variant-numeric:tabular-nums}
+
+  .card-body{padding:18px 16px 18px}
+  .card h2{
+    margin:0;font-size:19px;line-height:1.42;font-weight:800;letter-spacing:-.02em;color:#fff;
+  }
+  .keyline{
+    margin:10px 0 0;font-size:14.5px;font-weight:600;letter-spacing:-.01em;
+    color:var(--gold-soft);
+  }
+  .secrets{list-style:none;margin:16px 0 0;padding:16px 0 0;border-top:1px solid rgba(255,255,255,.07)}
+  .secrets li{
+    position:relative;padding-left:22px;margin:0 0 9px;
+    font-size:13px;line-height:1.6;color:#C6CDDA;
+  }
+  .secrets li:last-child{margin-bottom:0}
+  .secrets li::before{
+    content:"";position:absolute;left:2px;top:9px;
+    width:7px;height:7px;border-radius:2px;transform:rotate(45deg);
+    background:linear-gradient(135deg,var(--gold-soft),var(--gold));
+  }
+
+  /* ── 버튼 ───────────────────────────── */
+  .actions{display:grid;gap:10px;margin-top:18px}
+  .btn{
+    position:relative;display:flex;align-items:center;justify-content:center;
+    min-height:54px;padding:0 18px;border-radius:14px;
+    font-size:15.5px;font-weight:800;letter-spacing:-.01em;
+    text-decoration:none;border:1px solid transparent;
+    transition:transform .15s ease, filter .15s ease, box-shadow .15s ease;
+  }
+  .btn:active{transform:scale(.985)}
+  .btn .ico{position:absolute;right:16px;top:50%;transform:translateY(-50%);opacity:.75}
+  .btn-coupang{
+    background:linear-gradient(180deg,#EBCF97 0%,#D4AF6A 55%,#C29E58 100%);
+    color:#1A1408;
+    box-shadow:0 8px 22px rgba(212,175,106,.28), inset 0 1px 0 rgba(255,255,255,.45);
+  }
+  .btn-naver{
+    background:var(--naver);color:#fff;
+    box-shadow:0 8px 22px rgba(3,199,90,.22);
+  }
+  @media (hover:hover){
+    .btn-coupang:hover{filter:brightness(1.05)}
+    .btn-naver:hover{filter:brightness(1.06)}
+  }
+  .hint{
+    margin:12px 2px 0;text-align:center;
+    font-size:11.5px;color:#79839A;letter-spacing:-.01em;
+  }
+
+  /* ── 하단 ───────────────────────────── */
+  .next{
+    margin:26px 2px 0;padding:16px 16px;
+    border-radius:16px;border:1px dashed rgba(212,175,106,.26);
+    background:rgba(18,27,44,.5);
+    font-size:12.5px;color:#9FA9BB;
+  }
+  .next b{color:var(--gold-soft);font-weight:700}
+  footer{padding:30px 0 26px;text-align:center;font-size:11.5px;color:#6E7889}
+  footer .who{color:#98A2B3;font-weight:600}
+  footer a{color:#98A2B3;text-decoration:none;border-bottom:1px solid rgba(152,162,179,.35)}
+
+  /* ── 고정 고지 ─────────────────────── */
+  .disclosure{
+    position:fixed;left:0;right:0;bottom:0;z-index:50;
+    padding:9px 16px calc(9px + env(safe-area-inset-bottom));
+    background:rgba(8,13,23,.94);
+    border-top:1px solid rgba(212,175,106,.16);
+    -webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);
+    font-size:10.5px;line-height:1.5;color:#7E8899;text-align:center;
+  }
+  .disclosure p{margin:0;max-width:640px;margin-inline:auto}
+
+  @media (min-width:520px){
+    .actions{grid-template-columns:1fr 1fr}
+    .card h2{font-size:20px}
+    .card-body{padding:20px 20px 20px}
+    header{padding:52px 0 30px}
+  }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+  :focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:10px}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+
+  <header>
+    <!-- 로고 심볼: 아바타와 같은 골드 선물상자 + 열쇠구멍 -->
+    <svg class="mark" viewBox="0 0 100 100" role="img" aria-label="물건의 비밀 로고">
+      <defs>
+        <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#F0DCAE"/>
+          <stop offset="48%" stop-color="#D4AF6A"/>
+          <stop offset="100%" stop-color="#B8913F"/>
+        </linearGradient>
+      </defs>
+      <g fill="none" stroke="url(#g)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M30 26c-6 0-10-4-10-9s4-8 8-8 7 3 7 8"/>
+        <path d="M70 26c6 0 10-4 10-9s-4-8-8-8-7 3-7 8"/>
+        <path d="M46 17h8v9h-8z"/>
+        <rect x="20" y="26" width="60" height="15" rx="1.5"/>
+        <rect x="24" y="41" width="52" height="40" rx="1.5"/>
+        <circle cx="50" cy="55" r="6.4"/>
+        <path d="M47.6 60.6 46 71h8l-1.6-10.4"/>
+      </g>
+    </svg>
+    <h1 class="wordmark">물건의 <span>비밀</span></h1>
+    <p class="latin">Secret of Things</p>
+    <p class="slogan">알고 보면 사게 되는 세상 모든 물건의 비밀</p>
+    <div class="rule"></div>
+  </header>
+
+  <div class="section-head">오늘의 물건</div>
+
+  <article class="card" aria-labelledby="p01">
+    <div class="shot">
+      <span class="badge"><b>01</b> · 주방 필수템</span>
+      <img src="./img/01-cellulose.jpg" alt="천연 셀룰로오스 행주 클로즈업" width="1000" height="1000" loading="eager">
+    </div>
+
+    <div class="card-body">
+      <h2 id="p01">삶아도 쉰내 안 나는 천연 셀룰로오스 행주 (스웨덴 행주)</h2>
+      <p class="keyline">물기 15배 흡수 · 마르면 돌처럼 굳어 세균 번식 0%</p>
+
+      <ul class="secrets">
+        <li>면 행주는 속이 빈 섬유 안에 물기가 고여, 하루만 지나도 쉰내가 납니다.</li>
+        <li>천연 셀룰로오스는 자기 무게의 15배까지 물을 단숨에 빨아들입니다.</li>
+        <li>마르면 돌처럼 딱딱하게 굳어서, 세균이 번식할 물기가 남지 않습니다.</li>
+      </ul>
+
+      <div class="actions">
+        <!-- ▼ 쿠팡 파트너스 링크: 파트너스 단축 링크를 받으면 아래 href 값만 바꾸면 됩니다 ▼ -->
+        <a class="btn btn-coupang"
+           href="https://www.coupang.com/np/search?q=%EC%B2%9C%EC%97%B0+%EC%85%80%EB%A3%B0%EB%A1%9C%EC%98%A4%EC%8A%A4+%ED%96%89%EC%A3%BC"
+           target="_blank" rel="sponsored nofollow noopener noreferrer">
+          쿠팡 최저가 보러가기
+          <svg class="ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+        </a>
+        <!-- ▲ 쿠팡 파트너스 링크 끝 ▲ -->
+
+        <!-- ▼ 네이버 쇼핑 링크: 제휴/스마트스토어 링크가 생기면 href만 교체 ▼ -->
+        <a class="btn btn-naver"
+           href="https://search.shopping.naver.com/search/all?query=%EC%B2%9C%EC%97%B0+%EC%85%80%EB%A3%B0%EB%A1%9C%EC%98%A4%EC%8A%A4+%ED%96%89%EC%A3%BC"
+           target="_blank" rel="sponsored nofollow noopener noreferrer">
+          네이버 쇼핑에서 보기
+          <svg class="ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+        </a>
+        <!-- ▲ 네이버 쇼핑 링크 끝 ▲ -->
+      </div>
+
+      <p class="hint">가격은 판매처 사정에 따라 달라질 수 있어요.</p>
+    </div>
+  </article>
+
+  <p class="next"><b>다음 편 예고</b> — 물건의 비밀은 매일 한 개씩. 광고 문구 대신, 구조와 소재로만 골라 올립니다.</p>
+
+  <footer>
+    <p class="who">물건의 비밀 · Secret of Things</p>
+    <p>인스타그램 <a href="https://www.instagram.com/itemsecret_daily/" target="_blank" rel="noopener">@itemsecret_daily</a></p>
+    <p>© 2026 물건의 비밀</p>
+  </footer>
+
+</div>
+
+<!-- 하단 고정 고지 (쿠팡 파트너스 필수 문구) -->
+<div class="disclosure" role="note">
+  <p>이 페이지의 상품 링크에는 쿠팡 파트너스 등 제휴 활동의 일환으로 일정액의 수수료를 제공받는 링크가 포함될 수 있습니다.</p>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"물건의 비밀",
+  "alternateName":"Secret of Things",
+  "url":"https://niceguy830623.github.io/itemsecret/",
+  "description":"알고 보면 사게 되는 세상 모든 물건의 비밀 — 모바일 상품 큐레이션"
+}
+</script>
+</body>
+</html>
