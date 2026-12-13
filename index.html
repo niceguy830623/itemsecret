@@ -55,8 +55,8 @@
   .wrap{max-width:640px;margin:0 auto;padding:0 18px}
 
   /* ── 헤더 ───────────────────────────── */
-  header{padding:38px 0 26px;text-align:center}
-  .mark{height:70px;width:auto;margin:0 auto 16px;display:block}
+  header{padding:26px 0 20px;text-align:center}
+  .mark{height:56px;width:auto;margin:0 auto 12px;display:block}
   .wordmark{
     margin:0;font-size:25px;font-weight:800;letter-spacing:-.02em;
     color:#fff;
@@ -67,11 +67,11 @@
     color:var(--gold);text-transform:uppercase;
   }
   .slogan{
-    margin:16px auto 0;max-width:22em;
+    margin:12px auto 0;max-width:22em;
     font-size:13.5px;font-weight:500;color:var(--muted);letter-spacing:-.01em;
   }
   .rule{
-    width:34px;height:2px;margin:22px auto 0;border-radius:2px;
+    width:34px;height:2px;margin:16px auto 0;border-radius:2px;
     background:linear-gradient(90deg,rgba(212,175,106,0),var(--gold),rgba(212,175,106,0));
   }
 
@@ -94,7 +94,7 @@
     box-shadow:0 18px 44px rgba(0,0,0,.45), inset 0 1px 0 rgba(255,255,255,.04);
     overflow:hidden;
   }
-  .shot{position:relative;aspect-ratio:4/5;overflow:hidden;background:#0B1220}
+  .shot{position:relative;aspect-ratio:1/1;overflow:hidden;background:#0B1220}
   .shot img{width:100%;height:100%;object-fit:cover;display:block}
   .shot::after{
     content:"";position:absolute;inset:0;
@@ -118,7 +118,12 @@
     margin:10px 0 0;font-size:14.5px;font-weight:600;letter-spacing:-.01em;
     color:var(--gold-soft);
   }
-  .secrets{list-style:none;margin:16px 0 0;padding:16px 0 0;border-top:1px solid rgba(255,255,255,.07)}
+  .secrets{list-style:none;margin:18px 0 0;padding:18px 0 0;border-top:1px solid rgba(255,255,255,.07)}
+  .secrets-title{
+    margin:18px 0 0;padding-top:16px;border-top:1px solid rgba(255,255,255,.07);
+    font-size:11px;font-weight:700;letter-spacing:.16em;color:rgba(212,175,106,.8);
+  }
+  .secrets-title + .secrets{margin-top:10px;padding-top:0;border-top:0}
   .secrets li{
     position:relative;padding-left:22px;margin:0 0 9px;
     font-size:13px;line-height:1.6;color:#C6CDDA;
@@ -131,7 +136,7 @@
   }
 
   /* ── 버튼 ───────────────────────────── */
-  .actions{display:grid;gap:10px;margin-top:18px}
+  .actions{display:grid;gap:10px;margin-top:16px}
   .btn{
     position:relative;display:flex;align-items:center;justify-content:center;
     min-height:54px;padding:0 18px;border-radius:14px;
@@ -155,7 +160,7 @@
     .btn-naver:hover{filter:brightness(1.06)}
   }
   .hint{
-    margin:12px 2px 0;text-align:center;
+    margin:10px 2px 0;text-align:center;
     font-size:11.5px;color:#79839A;letter-spacing:-.01em;
   }
 
@@ -210,18 +215,12 @@
   <article class="card" aria-labelledby="p01">
     <div class="shot">
       <span class="badge"><b>01</b> · 주방 필수템</span>
-      <img src="./img/01-cellulose.jpg?v=2" alt="마르면 딱딱하게 굳은 셀룰로오스 행주와 물에 불어 말랑해진 행주" width="1120" height="1400" loading="eager">
+      <img src="./img/01-cellulose.jpg?v=3" alt="마르면 딱딱하게 굳은 셀룰로오스 행주와 물에 불어 말랑해진 행주" width="1120" height="1120" loading="eager">
     </div>
 
     <div class="card-body">
       <h2 id="p01">삶아도 쉰내 안 나는 천연 셀룰로오스 행주 (스웨덴 행주)</h2>
       <p class="keyline">물기 15배 흡수 · 마르면 돌처럼 굳어 세균 번식 0%</p>
-
-      <ul class="secrets">
-        <li>면 행주는 속이 빈 섬유 안에 물기가 고여, 하루만 지나도 쉰내가 납니다.</li>
-        <li>천연 셀룰로오스는 자기 무게의 15배까지 물을 단숨에 빨아들입니다.</li>
-        <li>마르면 돌처럼 딱딱하게 굳어서, 세균이 번식할 물기가 남지 않습니다.</li>
-      </ul>
 
       <div class="actions">
         <!-- ▼ 쿠팡 파트너스 링크: 파트너스 단축 링크를 받으면 아래 href 값만 바꾸면 됩니다 ▼ -->
@@ -244,6 +243,13 @@
       </div>
 
       <p class="hint">가격은 판매처 사정에 따라 달라질 수 있어요.</p>
+
+      <p class="secrets-title">이 물건의 비밀</p>
+      <ul class="secrets">
+        <li>면 행주는 속이 빈 섬유 안에 물기가 고여, 하루만 지나도 쉰내가 납니다.</li>
+        <li>천연 셀룰로오스는 자기 무게의 15배까지 물을 단숨에 빨아들입니다.</li>
+        <li>마르면 돌처럼 딱딱하게 굳어서, 세균이 번식할 물기가 남지 않습니다.</li>
+      </ul>
     </div>
   </article>
 
