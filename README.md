@@ -3,7 +3,9 @@
 인스타그램 `@itemsecret_daily` · 네이버 클립 채널 **물건의 비밀**의 모바일 상품 큐레이션 페이지입니다.
 프로필 링크 하나로 연결되며, GitHub Pages에서 무료로 돌아갑니다.
 
-- 주소: <https://niceguy830623.github.io/itemsecret/>
+- 주소(실제 서빙): <https://modelh.kr/itemsecret/>
+  - `https://niceguy830623.github.io/itemsecret/` 은 GitHub 계정에 `modelh.kr` 도메인이 연결돼 있어 위 주소로 301 리다이렉트됩니다. 그래서 canonical·OG 태그도 `modelh.kr/itemsecret/` 기준입니다.
+  - 쇼핑 전용 도메인을 따로 연결하면 그때 canonical·og:url·og:image 주소만 바꾸면 됩니다.
 - 홈페이지 파일: `index.html` (한 장으로 완결 — 빌드 과정 없음)
 
 ## 새 상품 추가하는 법
@@ -16,7 +18,8 @@
 3. `<p class="keyline">한 줄 핵심</p>` — 카드에서 가장 눈에 띄는 문장
 4. 두 버튼의 `href` — 쿠팡/네이버 링크
 
-사진은 `img/` 폴더에 넣고 `<img src="./img/파일명.jpg">`로 연결합니다. (정사각 1000×1000 권장)
+사진은 `img/` 폴더에 넣고 `<img src="./img/파일명.jpg?v=1">`로 연결합니다. (정사각 1000×1000 이상 권장)
+사진을 바꿨는데 옛 사진이 보이면 `?v=2`, `?v=3` 처럼 숫자만 올리면 바로 반영됩니다.
 
 ## 쿠팡 파트너스 단축 링크로 교체하는 법
 
