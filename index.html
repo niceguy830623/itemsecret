@@ -79,6 +79,7 @@
     letter-spacing:0;font-size:11px;font-weight:700;color:#8B95A8;
     padding:1px 7px;border-radius:999px;background:rgba(255,255,255,.06);
   }
+  .section-head[hidden]{display:none}
   .section-head::after{
     content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--line),rgba(212,175,106,0));
   }
@@ -223,6 +224,7 @@
 
   /* ── 꿀팁(상세) 아코디언 ──────────────── */
   .tips{display:grid;gap:8px;margin:0}
+  .tips[hidden]{display:none}
   .tip{
     border-radius:14px;border:1px solid rgba(212,175,106,.16);
     background:rgba(18,27,44,.55);
