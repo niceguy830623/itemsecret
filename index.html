@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>오늘 꿀템 | 알고 보면 사게 되는 세상 모든 꿀템</title>
-<meta name="description" content="광고 없이, 실제로 써 보고 남는 물건만. 오늘 꿀템이 하루에 하나씩 골라 담는 모바일 큐레이션. 3호는 충전식 보풀 제거기, 2호는 유막 제거 티슈(9,500원·로켓배송), 1호는 윈프라이스 천연 셀룰로오스 행주 화이트 5개(10,900원·로켓배송)입니다.">
+<meta name="description" content="광고 없이, 실제로 써 보고 남는 물건만. 오늘 꿀템이 하루에 하나씩 골라 담는 모바일 큐레이션. 3호는 필립스 충전식 보풀 제거기, 2호는 유막 제거 티슈 30매(9,500원·로켓배송), 1호는 윈프라이스 천연 셀룰로오스 행주 5개(10,900원·로켓배송)입니다.">
 <meta name="theme-color" content="#0A111E">
 <link rel="canonical" href="https://modelh.kr/itemsecret/">
 
@@ -34,8 +34,6 @@
     --text:#F3F5F9;
     --muted:#98A2B3;
     --line:rgba(212,175,106,.22);
-    --naver:#03C75A;
-    --radius:20px;
   }
   *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
   html{-webkit-text-size-adjust:100%}
@@ -49,193 +47,240 @@
     background-attachment:fixed;
     line-height:1.6;
     word-break:keep-all;
-    padding-bottom:0;
     -webkit-font-smoothing:antialiased;
   }
   .wrap{max-width:640px;margin:0 auto;padding:0 18px}
 
-  /* ── 헤더 ───────────────────────────── */
-  header{padding:22px 0 16px;text-align:center}
-  .mark{height:50px;width:auto;margin:0 auto 10px;display:block}
-  .wordmark{
-    margin:0;font-size:25px;font-weight:800;letter-spacing:-.02em;
-    color:#fff;
-  }
+  /* ── 헤더 (모바일에서 낮게) ─────────────── */
+  header{padding:16px 0 12px;text-align:center}
+  .mark{height:42px;width:auto;margin:0 auto 8px;display:block}
+  .wordmark{margin:0;font-size:22px;font-weight:800;letter-spacing:-.02em;color:#fff}
   .wordmark span{color:var(--gold)}
   .latin{
-    margin:7px 0 0;font-size:10.5px;font-weight:600;letter-spacing:.32em;
+    margin:5px 0 0;font-size:9.5px;font-weight:600;letter-spacing:.3em;
     color:var(--gold);text-transform:uppercase;
   }
   .slogan{
-    margin:12px auto 0;max-width:22em;
-    font-size:13.5px;font-weight:500;color:var(--muted);letter-spacing:-.01em;
+    margin:8px auto 0;max-width:24em;
+    font-size:12px;font-weight:500;color:var(--muted);letter-spacing:-.01em;
   }
   .rule{
-    width:34px;height:2px;margin:16px auto 0;border-radius:2px;
+    width:30px;height:2px;margin:12px auto 0;border-radius:2px;
     background:linear-gradient(90deg,rgba(212,175,106,0),var(--gold),rgba(212,175,106,0));
   }
 
   /* ── 섹션 라벨 ───────────────────────── */
   .section-head{
-    display:flex;align-items:center;gap:10px;
-    margin:22px 2px 12px;
+    display:flex;align-items:center;gap:8px;
+    margin:20px 2px 10px;
     font-size:11.5px;font-weight:700;letter-spacing:.18em;color:rgba(212,175,106,.85);
+  }
+  .section-head .cnt{
+    letter-spacing:0;font-size:11px;font-weight:700;color:#8B95A8;
+    padding:1px 7px;border-radius:999px;background:rgba(255,255,255,.06);
   }
   .section-head::after{
     content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--line),rgba(212,175,106,0));
   }
 
-  /* ── 상품 카드 ───────────────────────── */
-  .card{
-    position:relative;
-    border-radius:var(--radius);
-    background:linear-gradient(180deg,var(--card) 0%,var(--card-2) 100%);
-    border:1px solid rgba(212,175,106,.18);
-    box-shadow:0 18px 44px rgba(0,0,0,.45), inset 0 1px 0 rgba(255,255,255,.04);
-    overflow:hidden;
-  }
-  .shot{position:relative;aspect-ratio:1/1;overflow:hidden;background:#0B1220}
-  .shot img{width:100%;height:100%;object-fit:cover;object-position:50% 36%;display:block}
-  .shot::after{
-    content:"";position:absolute;inset:0;
-    background:linear-gradient(180deg,rgba(8,13,23,.34) 0%,rgba(10,17,30,0) 42%,rgba(14,22,38,.94) 100%);
-  }
-  .badge{
-    position:absolute;left:14px;top:14px;z-index:2;
-    display:inline-flex;align-items:center;gap:6px;
-    padding:7px 12px;border-radius:999px;
-    background:rgba(8,13,23,.72);border:1px solid rgba(212,175,106,.5);
-    -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
-    font-size:11.5px;font-weight:700;letter-spacing:.04em;color:var(--gold-soft);
-  }
-  .badge b{font-weight:800;color:var(--gold);font-variant-numeric:tabular-nums}
-
-  .card + .card{margin-top:14px}
-  .card-body{padding:15px 16px 18px}
-  .card h2{
-    margin:0;font-size:19px;line-height:1.42;font-weight:800;letter-spacing:-.02em;color:#fff;
-  }
-  .keyline{
-    margin:10px 0 0;font-size:14.5px;font-weight:600;letter-spacing:-.01em;
-    color:var(--gold-soft);
-  }
-  .product{
-    display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 10px;
-    margin:12px 0 0;padding:10px 12px;border-radius:12px;
-    background:rgba(10,17,30,.55);border:1px solid rgba(255,255,255,.07);
-    font-size:12.5px;line-height:1.45;letter-spacing:-.01em;
-  }
-  .product .pname{font-weight:600;color:#DCE2EB}
-  .product .pmeta{font-weight:800;color:var(--gold-soft);white-space:nowrap;font-variant-numeric:tabular-nums}
-
-  .secrets{list-style:none;margin:18px 0 0;padding:18px 0 0;border-top:1px solid rgba(255,255,255,.07)}
-  .secrets-title{
-    margin:18px 0 0;padding-top:16px;border-top:1px solid rgba(255,255,255,.07);
-    font-size:11px;font-weight:700;letter-spacing:.16em;color:rgba(212,175,106,.8);
-  }
-  .secrets-title + .secrets{margin-top:10px;padding-top:0;border-top:0}
-  .secrets li{
-    position:relative;padding-left:22px;margin:0 0 9px;
-    font-size:13px;line-height:1.6;color:#C6CDDA;
-  }
-  .secrets li:last-child{margin-bottom:0}
-  .secrets li::before{
-    content:"";position:absolute;left:2px;top:9px;
-    width:7px;height:7px;border-radius:2px;transform:rotate(45deg);
-    background:linear-gradient(135deg,var(--gold-soft),var(--gold));
-  }
-
-  /* ── 버튼 ───────────────────────────── */
-  .actions{display:grid;gap:10px;margin-top:13px}
-  .btn{
-    position:relative;display:flex;align-items:center;justify-content:center;
-    min-height:54px;padding:0 18px;border-radius:14px;
-    font-size:15.5px;font-weight:800;letter-spacing:-.01em;
-    text-decoration:none;border:1px solid transparent;
-    transition:transform .15s ease, filter .15s ease, box-shadow .15s ease;
-  }
-  .btn:active{transform:scale(.985)}
-  .btn .ico{position:absolute;right:16px;top:50%;transform:translateY(-50%);opacity:.75}
-  .btn-coupang{
-    background:linear-gradient(180deg,#EBCF97 0%,#D4AF6A 55%,#C29E58 100%);
-    color:#1A1408;
-    box-shadow:0 8px 22px rgba(212,175,106,.28), inset 0 1px 0 rgba(255,255,255,.45);
-  }
-  .btn-naver{
-    background:linear-gradient(180deg,#05C661 0%,#03B455 100%);color:#fff;
-    box-shadow:0 8px 22px rgba(3,199,90,.20), inset 0 1px 0 rgba(255,255,255,.22);
-  }
-  @media (hover:hover){
-    .btn-coupang:hover{filter:brightness(1.05)}
-    .btn-naver:hover{filter:brightness(1.06)}
-  }
-  .hint{
-    margin:10px 2px 0;text-align:center;
-    font-size:11.5px;color:#79839A;letter-spacing:-.01em;
-  }
-
   /* ── 이사·입주 무료견적 배너 ─────────── */
   .quote{
-    display:flex;align-items:center;gap:13px;
-    margin:20px 0 0;padding:15px 15px;
-    border-radius:18px;text-decoration:none;
+    display:flex;align-items:center;gap:12px;
+    margin:16px 0 0;padding:13px 14px;
+    border-radius:16px;text-decoration:none;
     background:
       radial-gradient(130% 150% at 100% 0%, rgba(212,175,106,.20) 0%, rgba(212,175,106,0) 58%),
       linear-gradient(180deg,#152036 0%,#101A2B 100%);
     border:1px solid rgba(212,175,106,.42);
-    box-shadow:0 14px 34px rgba(0,0,0,.38), inset 0 1px 0 rgba(255,255,255,.05);
+    box-shadow:0 12px 30px rgba(0,0,0,.38), inset 0 1px 0 rgba(255,255,255,.05);
     transition:transform .15s ease, filter .15s ease;
   }
   .quote:active{transform:scale(.988)}
   .quote .qico{
-    flex:0 0 auto;width:46px;height:46px;border-radius:14px;
+    flex:0 0 auto;width:42px;height:42px;border-radius:13px;
     display:grid;place-items:center;
     background:linear-gradient(160deg,rgba(212,175,106,.26),rgba(212,175,106,.10));
     border:1px solid rgba(212,175,106,.44);color:var(--gold-soft);
   }
   .quote .qbody{flex:1 1 auto;min-width:0}
   .quote .qkicker{
-    display:block;font-size:10.5px;font-weight:800;letter-spacing:.12em;
-    color:var(--gold);
+    display:block;font-size:10px;font-weight:800;letter-spacing:.12em;color:var(--gold);
   }
   .quote .qtitle{
-    display:block;margin-top:4px;
-    font-size:14.5px;line-height:1.42;font-weight:800;letter-spacing:-.02em;color:#fff;
+    display:block;margin-top:3px;
+    font-size:14px;line-height:1.4;font-weight:800;letter-spacing:-.02em;color:#fff;
   }
   .quote .qsub{
-    display:block;margin-top:5px;font-size:11.5px;line-height:1.45;color:#9BA6B8;letter-spacing:-.01em;
+    display:block;margin-top:4px;font-size:11px;line-height:1.45;color:#9BA6B8;letter-spacing:-.01em;
   }
   .quote .qarrow{flex:0 0 auto;color:var(--gold-soft);opacity:.9}
   @media (hover:hover){ .quote:hover{filter:brightness(1.06)} }
   .quote-note{
-    margin:8px 3px 0;text-align:center;
-    font-size:10px;line-height:1.6;color:#6E7889;letter-spacing:-.01em;
+    margin:6px 3px 0;text-align:center;
+    font-size:9.5px;line-height:1.6;color:#6E7889;letter-spacing:-.01em;
+  }
+
+  /* ── 실시간 검색창 ───────────────────── */
+  .search{position:relative;margin:14px 0 0}
+  .search .sicon{
+    position:absolute;left:13px;top:50%;transform:translateY(-50%);
+    color:#8B95A8;display:grid;place-items:center;pointer-events:none;
+  }
+  .search input{
+    width:100%;height:50px;padding:0 46px 0 41px;
+    border-radius:14px;
+    background:rgba(18,27,44,.9);
+    border:1px solid rgba(212,175,106,.28);
+    color:var(--text);
+    font:inherit;font-size:13.5px;font-weight:600;letter-spacing:-.01em;
+    -webkit-appearance:none;appearance:none;
+    transition:border-color .15s ease, box-shadow .15s ease;
+  }
+  .search input::placeholder{color:#727D90;font-weight:500;font-size:12.5px}
+  .search input::-webkit-search-cancel-button,
+  .search input::-webkit-search-decoration{-webkit-appearance:none;appearance:none;display:none}
+  .search input:focus{
+    outline:none;border-color:rgba(212,175,106,.72);
+    box-shadow:0 0 0 3px rgba(212,175,106,.14);
+  }
+  .s-clear{
+    position:absolute;right:8px;top:50%;transform:translateY(-50%);
+    width:34px;height:34px;border-radius:50%;border:0;
+    background:rgba(255,255,255,.09);color:#CCD4E0;
+    font-size:17px;line-height:1;font-weight:700;
+    display:grid;place-items:center;cursor:pointer;
+    transition:background .15s ease;
+  }
+  .s-clear:active{background:rgba(255,255,255,.18)}
+  .s-clear[hidden]{display:none}
+
+  /* ── 2열 컴팩트 그리드 ───────────────── */
+  .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:11px;margin:0}
+  .item{
+    display:flex;flex-direction:column;
+    border-radius:16px;overflow:hidden;
+    background:linear-gradient(180deg,var(--card) 0%,var(--card-2) 100%);
+    border:1px solid rgba(212,175,106,.18);
+    box-shadow:0 10px 26px rgba(0,0,0,.42), inset 0 1px 0 rgba(255,255,255,.04);
+  }
+  .item[hidden]{display:none}
+  .thumb{position:relative;display:block;aspect-ratio:1/1;overflow:hidden;background:#0B1220}
+  .thumb img{width:100%;height:100%;object-fit:cover;object-position:50% 38%;display:block}
+  .thumb::after{
+    content:"";position:absolute;inset:0;
+    background:linear-gradient(180deg,rgba(8,13,23,.30) 0%,rgba(10,17,30,0) 46%,rgba(14,22,38,.72) 100%);
+  }
+  .num{
+    position:absolute;left:8px;top:8px;z-index:2;
+    padding:3px 8px;border-radius:999px;
+    background:rgba(8,13,23,.78);border:1px solid rgba(212,175,106,.55);
+    -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
+    font-size:10.5px;font-weight:800;letter-spacing:.02em;
+    color:var(--gold-soft);font-variant-numeric:tabular-nums;
+  }
+  .ibody{display:flex;flex-direction:column;flex:1 1 auto;padding:9px 10px 10px}
+  .ititle{
+    margin:0;font-size:13px;line-height:1.38;font-weight:800;letter-spacing:-.02em;color:#fff;
+    display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
+    min-height:2.76em;
+  }
+  .imeta{
+    margin:5px 0 0;font-size:11px;font-weight:800;letter-spacing:-.01em;
+    color:var(--gold-soft);font-variant-numeric:tabular-nums;
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+  }
+  .cta{
+    margin-top:9px;display:flex;align-items:center;justify-content:center;
+    height:38px;border-radius:11px;
+    background:linear-gradient(180deg,#EBCF97 0%,#D4AF6A 58%,#C29E58 100%);
+    color:#1A1408;text-decoration:none;
+    font-size:12.5px;font-weight:800;letter-spacing:-.02em;
+    box-shadow:0 6px 16px rgba(212,175,106,.22), inset 0 1px 0 rgba(255,255,255,.42);
+    transition:transform .15s ease, filter .15s ease;
+  }
+  .cta:active{transform:scale(.982)}
+  @media (hover:hover){ .cta:hover{filter:brightness(1.05)} }
+  .alt{
+    margin-top:6px;display:flex;align-items:center;justify-content:center;
+    height:26px;border-radius:9px;
+    border:1px solid rgba(255,255,255,.12);
+    color:#AEB8C8;text-decoration:none;
+    font-size:10.5px;font-weight:700;letter-spacing:-.01em;
+    transition:border-color .15s ease, color .15s ease;
+  }
+  @media (hover:hover){ .alt:hover{border-color:rgba(212,175,106,.45);color:#DCE2EB} }
+
+  .empty{
+    margin:12px 0 0;padding:22px 16px;text-align:center;
+    border-radius:14px;border:1px dashed rgba(212,175,106,.28);
+    background:rgba(18,27,44,.5);
+    font-size:12.5px;line-height:1.7;color:#9FA9BB;letter-spacing:-.01em;
+  }
+  .empty b{color:var(--gold-soft);font-weight:800}
+  .empty[hidden]{display:none}
+
+  .pricenote{margin:9px 2px 0;text-align:center;font-size:9.5px;line-height:1.6;color:#6B7587;letter-spacing:-.01em}
+
+  /* ── 꿀팁(상세) 아코디언 ──────────────── */
+  .tips{display:grid;gap:8px;margin:0}
+  .tip{
+    border-radius:14px;border:1px solid rgba(212,175,106,.16);
+    background:rgba(18,27,44,.55);
+    -webkit-backdrop-filter:blur(2px);backdrop-filter:blur(2px);
+  }
+  .tip[hidden]{display:none}
+  .tip summary{
+    cursor:pointer;list-style:none;
+    display:flex;align-items:center;gap:8px;
+    padding:12px 13px;
+    font-size:12.5px;font-weight:700;color:#DCE2EB;letter-spacing:-.01em;
+  }
+  .tip summary::-webkit-details-marker{display:none}
+  .tip summary .n{color:var(--gold);font-weight:800;font-variant-numeric:tabular-nums}
+  .tip summary .chev{margin-left:auto;color:var(--gold-soft);opacity:.85;transition:transform .18s ease}
+  details[open] summary .chev{transform:rotate(180deg)}
+  .tipbody{padding:0 13px 13px;border-top:1px solid rgba(255,255,255,.07);padding-top:11px}
+  .keyline{margin:0 0 9px;font-size:12px;font-weight:700;color:var(--gold-soft);letter-spacing:-.01em}
+  .secrets{list-style:none;margin:0;padding:0}
+  .secrets li{
+    position:relative;padding-left:20px;margin:0 0 8px;
+    font-size:12.5px;line-height:1.62;color:#C6CDDA;
+  }
+  .secrets li:last-child{margin-bottom:0}
+  .secrets li::before{
+    content:"";position:absolute;left:2px;top:8px;
+    width:6px;height:6px;border-radius:2px;transform:rotate(45deg);
+    background:linear-gradient(135deg,var(--gold-soft),var(--gold));
   }
 
   /* ── 하단 ───────────────────────────── */
   .next{
-    margin:26px 2px 0;padding:16px 16px;
+    margin:26px 2px 0;padding:15px 15px;
     border-radius:16px;border:1px dashed rgba(212,175,106,.26);
     background:rgba(18,27,44,.5);
     font-size:12.5px;color:#9FA9BB;
   }
   .next b{color:var(--gold-soft);font-weight:700}
-  footer{padding:30px 0 26px;text-align:center;font-size:11.5px;color:#6E7889}
+  footer{padding:28px 0 26px;text-align:center;font-size:11.5px;color:#6E7889}
   footer .who{color:#98A2B3;font-weight:600}
   footer a{color:#98A2B3;text-decoration:none;border-bottom:1px solid rgba(152,162,179,.35)}
-
-  /* ── 대가성 고지 (푸터에만 한 번) ───── */
   footer .claim{
     margin:14px auto 0;max-width:26em;
     font-size:10.5px;line-height:1.7;color:#697385;letter-spacing:-.01em;
   }
 
-  @media (min-width:520px){
-    .actions{grid-template-columns:1fr 1fr}
-    .card h2{font-size:20px}
-    .card-body{padding:20px 20px 20px}
-    .shot{aspect-ratio:4/3}
-    header{padding:40px 0 26px}
+  @media (min-width:430px){
+    .grid{gap:12px}
+    .ititle{font-size:13.5px}
+    .ibody{padding:10px 11px 11px}
+  }
+  @media (min-width:560px){
+    .grid{grid-template-columns:repeat(3,1fr)}
+    header{padding:34px 0 22px}
+    .mark{height:50px}
+    .wordmark{font-size:25px}
+    .slogan{font-size:13.5px}
+    .quote{margin-top:20px;padding:15px}
   }
   @media (prefers-reduced-motion:reduce){*{transition:none!important}}
   :focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:10px}
@@ -257,11 +302,11 @@
   <!-- ▼ 이사·입주청소·커튼·인터넷 무료견적 (애드릭스 제휴) → modelh.kr/moving/ ▼ -->
   <a class="quote" href="https://modelh.kr/moving/">
     <span class="qico" aria-hidden="true">
-      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5 12 3l9 6.5"/><path d="M5.5 11v9h13v-9"/><path d="M10 20v-5h4v5"/></svg>
+      <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5 12 3l9 6.5"/><path d="M5.5 11v9h13v-9"/><path d="M10 20v-5h4v5"/></svg>
     </span>
     <span class="qbody">
       <span class="qkicker">이사·커튼 무료견적</span>
-      <span class="qtitle">이사·입주청소·커튼·인터넷<br>무료 견적 비교</span>
+      <span class="qtitle">이사·입주청소·커튼·인터넷 무료 견적 비교</span>
       <span class="qsub">방문 견적 2~3곳을 한 번에 비교하고 골라보세요</span>
     </span>
     <svg class="qarrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
@@ -269,146 +314,114 @@
   <p class="quote-note">애드릭스 제휴 홍보로 소정의 수수료를 지급받습니다.</p>
   <!-- ▲ 무료견적 배너 끝 ▲ -->
 
-  <div class="section-head">오늘의 물건</div>
+  <!-- ▼ 실시간 검색: 번호(01·02·03) 또는 상품명·키워드로 카드 필터링 ▼ -->
+  <div class="search" role="search">
+    <span class="sicon" aria-hidden="true">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5 21 21"/></svg>
+    </span>
+    <label for="q" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap">번호 또는 상품명 검색</label>
+    <input id="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="번호 또는 상품명 검색 (예: 보풀, 유막, 행주)" aria-describedby="qhelp">
+    <button class="s-clear" id="qClear" type="button" aria-label="검색어 지우기" hidden>&times;</button>
+  </div>
+  <p id="qhelp" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap">번호(01, 02, 03) 또는 상품명·키워드로 상품을 실시간으로 걸러 줍니다.</p>
+  <!-- ▲ 검색창 끝 ▲ -->
 
-  <!-- ▼ 3호 카드: 충전식 보풀 제거기 (2026-12-17 배포) — 쿠팡 링크는 '필립스 충전식 보풀제거기' 검색 결과로 연결 ▼ -->
-  <article class="card" aria-labelledby="p03">
-    <div class="shot">
-      <span class="badge"><b>03</b> · 겨울 필수템</span>
-      <img src="./img/03-lint-remover.jpg?v=1" alt="충전식 보풀 제거기로 니트 소매의 보풀을 밀어내는 손" width="1120" height="1120" loading="eager">
-    </div>
+  <div class="section-head" id="gridHead">오늘의 물건 <span class="cnt" id="cnt">3개</span></div>
 
-    <div class="card-body">
-      <h2 id="p03">몇 년 된 니트도 새 옷처럼, 미세 안전망 충전식 보풀 제거기</h2>
-      <p class="keyline">미세 안전망 · 충전식이라 건전지 교체 없이</p>
+  <!-- ▼ 2열 컴팩트 그리드: 최신순(03 → 02 → 01). 새 상품은 .item 블록 복사 ▼ -->
+  <div class="grid" id="grid" aria-live="polite">
 
-      <p class="product">
-        <span class="pname">필립스 충전식 보풀 제거기 (쿠팡 검색)</span>
-        <span class="pmeta">모델별 비교</span>
-      </p>
-
-      <div class="actions">
-        <!-- ▼ 쿠팡 파트너스 링크: 3호 = 충전식 보풀 제거기 검색 결과 (2026-12-17 연결) ▼ -->
-        <a class="btn btn-coupang"
-           href="https://link.coupang.com/a/jxVShD2hLU"
-           target="_blank" rel="sponsored nofollow noopener noreferrer">
-          쿠팡에서 보풀 제거기 보기
-          <svg class="ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
-        </a>
-        <!-- ▲ 쿠팡 파트너스 링크 끝 ▲ -->
-
-        <a class="btn btn-naver"
-           href="https://search.shopping.naver.com/search/all?query=%EB%B3%B4%ED%92%80%EC%A0%9C%EA%B1%B0%EA%B8%B0"
-           target="_blank" rel="sponsored nofollow noopener noreferrer">
-          네이버 쇼핑에서 보기
-          <svg class="ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
-        </a>
+    <!-- 3호: 충전식 보풀 제거기 — 쿠팡 링크는 '필립스 충전식 보풀제거기' 검색 결과로 연결 -->
+    <article class="item" data-keywords="03 3 03호 3호 보풀 보풀제거 보풀제거기 충전식 필립스 니트 코트 스웨터 세탁 겨울 lint remover">
+      <a class="thumb" href="https://link.coupang.com/a/jxVShD2hLU" target="_blank" rel="sponsored nofollow noopener noreferrer" aria-label="3호 충전식 보풀 제거기, 쿠팡에서 보기">
+        <span class="num">03</span>
+        <img src="./img/03-lint-remover.jpg?v=1" alt="충전식 보풀 제거기로 니트 소매의 보풀을 밀어내는 손" width="1120" height="1120" loading="eager">
+      </a>
+      <div class="ibody">
+        <h2 class="ititle">필립스 충전식 보풀 제거기</h2>
+        <p class="imeta">모델별 비교</p>
+        <a class="cta" href="https://link.coupang.com/a/jxVShD2hLU" target="_blank" rel="sponsored nofollow noopener noreferrer">쿠팡에서 보기</a>
+        <a class="alt" href="https://search.shopping.naver.com/search/all?query=%EB%B3%B4%ED%92%80%EC%A0%9C%EA%B1%B0%EA%B8%B0" target="_blank" rel="sponsored nofollow noopener noreferrer">네이버 쇼핑</a>
       </div>
+    </article>
 
-      <p class="hint">쿠팡 검색 결과로 연결되어, 모델과 가격을 한눈에 비교할 수 있어요.</p>
-
-      <p class="secrets-title">이 꿀템의 비밀</p>
-      <ul class="secrets">
-        <li>손으로 뜯거나 면도기로 밀면 올이 풀려 몇 년 된 니트는 그대로 못 입게 됩니다.</li>
-        <li>회전 칼날이 겉에 뜬 보풀만 잘라내고, 미세 안전망이 옷감을 지켜 줍니다.</li>
-        <li>충전식이라 건전지 교체 없이, 몇 년 된 코트도 1분 만에 새 옷처럼 정리됩니다.</li>
-      </ul>
-    </div>
-  </article>
-  <!-- ▲ 3호 카드 끝 ▲ -->
-
-  <!-- ▼ 2호 카드: 유막 제거 티슈 (2026-12-17 배포) ▼ -->
-  <article class="card" aria-labelledby="p02">
-    <div class="shot">
-      <span class="badge"><b>02</b> · 차량 필수템</span>
-      <img src="./img/02-oilfilm.jpg?v=1" alt="유막 낀 쪽은 불빛이 번지고 닦은 쪽은 맑게 보이는 앞유리 반반 비교" width="1120" height="1120" loading="lazy">
-    </div>
-
-    <div class="card-body">
-      <h2 id="p02">비 오는 밤 앞이 번져 보이는 앞유리 유막, 한 장으로 닦아내는 유막 제거 티슈</h2>
-      <p class="keyline">물 없이 한 장 · 앞유리부터 사이드미러까지 1분</p>
-
-      <p class="product">
-        <span class="pname">유막제거티슈 차량유막제거 30매 XL 야간안전</span>
-        <span class="pmeta">9,500원 · 로켓배송</span>
-      </p>
-
-      <div class="actions">
-        <!-- ▼ 쿠팡 파트너스 링크: 2호 = 유막제거티슈 차량유막제거 30매 XL (2026-12-17 연결) ▼ -->
-        <a class="btn btn-coupang"
-           href="https://link.coupang.com/a/jxVO3sYEU0"
-           target="_blank" rel="sponsored nofollow noopener noreferrer">
-          쿠팡에서 이 상품 구매하기
-          <svg class="ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
-        </a>
-        <!-- ▲ 쿠팡 파트너스 링크 끝 ▲ -->
-
-        <a class="btn btn-naver"
-           href="https://search.shopping.naver.com/search/all?query=%EC%9C%A0%EB%A7%89%EC%A0%9C%EA%B1%B0%ED%8B%B0%EC%8A%88"
-           target="_blank" rel="sponsored nofollow noopener noreferrer">
-          네이버 쇼핑에서 보기
-          <svg class="ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
-        </a>
+    <!-- 2호: 유막 제거 티슈 -->
+    <article class="item" data-keywords="02 2 02호 2호 유막 유막제거 유막제거티슈 티슈 차량 자동차 앞유리 와이퍼 30매 xl 야간안전">
+      <a class="thumb" href="https://link.coupang.com/a/jxVO3sYEU0" target="_blank" rel="sponsored nofollow noopener noreferrer" aria-label="2호 유막 제거 티슈 30매, 쿠팡에서 보기">
+        <span class="num">02</span>
+        <img src="./img/02-oilfilm.jpg?v=1" alt="유막 낀 쪽은 불빛이 번지고 닦은 쪽은 맑게 보이는 앞유리 반반 비교" width="1120" height="1120" loading="lazy">
+      </a>
+      <div class="ibody">
+        <h2 class="ititle">차량 유막 제거 티슈 30매</h2>
+        <p class="imeta">9,500원 · 로켓배송</p>
+        <a class="cta" href="https://link.coupang.com/a/jxVO3sYEU0" target="_blank" rel="sponsored nofollow noopener noreferrer">쿠팡에서 보기</a>
+        <a class="alt" href="https://search.shopping.naver.com/search/all?query=%EC%9C%A0%EB%A7%89%EC%A0%9C%EA%B1%B0%ED%8B%B0%EC%8A%88" target="_blank" rel="sponsored nofollow noopener noreferrer">네이버 쇼핑</a>
       </div>
+    </article>
 
-      <p class="hint">표시 가격은 2026년 12월 16일 확인 기준이며, 판매처 사정에 따라 달라질 수 있어요.</p>
-
-      <p class="secrets-title">이 꿀템의 비밀</p>
-      <ul class="secrets">
-        <li>비 오는 밤 마주 오는 차 불빛이 번져 보이는 건 와이퍼가 아니라, 유리에 눌어붙은 기름때(유막) 때문입니다.</li>
-        <li>와이퍼는 물만 밀어낼 뿐 유막은 벗겨내지 못하고, 일반 세정제로 닦아도 금방 다시 올라옵니다.</li>
-        <li>유막 제거 티슈 한 장이면 물 없이 앞유리부터 사이드미러까지 1분이면 끝납니다.</li>
-      </ul>
-    </div>
-  </article>
-  <!-- ▲ 2호 카드 끝 ▲ -->
-
-  <!-- ▼ 1호 카드: 윈프라이스 천연 셀룰로오스 행주 (2026-12-14 연결) ▼ -->
-  <article class="card" aria-labelledby="p01">
-    <div class="shot">
-      <span class="badge"><b>01</b> · 주방 필수템</span>
-      <img src="./img/01-cellulose.jpg?v=3" alt="마르면 딱딱하게 굳은 셀룰로오스 행주와 물에 불어 말랑해진 행주" width="1120" height="1120" loading="lazy">
-    </div>
-
-    <div class="card-body">
-      <h2 id="p01">삶아도 쉰내 안 나는 천연 셀룰로오스 행주 (스웨덴 행주)</h2>
-      <p class="keyline">물기 15배 흡수 · 마르면 돌처럼 굳어 세균 번식 0%</p>
-
-      <p class="product">
-        <span class="pname">윈프라이스 천연 셀룰로오스 행주 화이트, 5개</span>
-        <span class="pmeta">10,900원 · 로켓배송</span>
-      </p>
-
-      <div class="actions">
-        <!-- ▼ 쿠팡 파트너스 링크: 1호 = 윈프라이스 천연 셀룰로오스 행주 화이트 5개 (2026-12-14 연결) ▼ -->
-        <a class="btn btn-coupang"
-           href="https://link.coupang.com/a/jr5hGbp2bs"
-           target="_blank" rel="sponsored nofollow noopener noreferrer">
-          쿠팡에서 이 상품 구매하기
-          <svg class="ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
-        </a>
-        <!-- ▲ 쿠팡 파트너스 링크 끝 ▲ -->
-
-        <!-- ▼ 네이버 쇼핑 링크: 제휴/스마트스토어 링크가 생기면 href만 교체 ▼ -->
-        <a class="btn btn-naver"
-           href="https://search.shopping.naver.com/search/all?query=%EC%9C%88%ED%94%84%EB%9D%BC%EC%9D%B4%EC%8A%A4+%EC%85%80%EB%A3%B0%EB%A1%9C%EC%98%A4%EC%8A%A4+%ED%96%89%EC%A3%BC" 
-           target="_blank" rel="sponsored nofollow noopener noreferrer">
-          네이버 쇼핑에서 보기
-          <svg class="ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
-        </a>
-        <!-- ▲ 네이버 쇼핑 링크 끝 ▲ -->
+    <!-- 1호: 윈프라이스 천연 셀룰로오스 행주 -->
+    <article class="item" data-keywords="01 1 01호 1호 행주 셀룰로오스 스웨덴 주방 윈프라이스 천연 수세미 설거지">
+      <a class="thumb" href="https://link.coupang.com/a/jr5hGbp2bs" target="_blank" rel="sponsored nofollow noopener noreferrer" aria-label="1호 윈프라이스 셀룰로오스 행주 5개, 쿠팡에서 보기">
+        <span class="num">01</span>
+        <img src="./img/01-cellulose.jpg?v=3" alt="마르면 딱딱하게 굳은 셀룰로오스 행주와 물에 불어 말랑해진 행주" width="1120" height="1120" loading="lazy">
+      </a>
+      <div class="ibody">
+        <h2 class="ititle">윈프라이스 셀룰로오스 행주 5개</h2>
+        <p class="imeta">10,900원 · 로켓배송</p>
+        <a class="cta" href="https://link.coupang.com/a/jr5hGbp2bs" target="_blank" rel="sponsored nofollow noopener noreferrer">쿠팡에서 보기</a>
+        <a class="alt" href="https://search.shopping.naver.com/search/all?query=%EC%9C%88%ED%94%84%EB%9D%BC%EC%9D%B4%EC%8A%A4+%EC%85%80%EB%A3%B0%EB%A1%9C%EC%98%A4%EC%8A%A4+%ED%96%89%EC%A3%BC" target="_blank" rel="sponsored nofollow noopener noreferrer">네이버 쇼핑</a>
       </div>
+    </article>
 
-      <p class="hint">표시 가격은 2026년 12월 14일 확인 기준이며, 판매처 사정에 따라 달라질 수 있어요.</p>
+  </div>
+  <!-- ▲ 그리드 끝 ▲ -->
 
-      <p class="secrets-title">이 꿀템의 비밀</p>
-      <ul class="secrets">
-        <li>면 행주는 속이 빈 섬유 안에 물기가 고여, 하루만 지나도 쉰내가 납니다.</li>
-        <li>천연 셀룰로오스는 자기 무게의 15배까지 물을 단숨에 빨아들입니다.</li>
-        <li>마르면 돌처럼 딱딱하게 굳어서, 세균이 번식할 물기가 남지 않습니다.</li>
-      </ul>
-    </div>
-  </article>
+  <p class="empty" id="empty" hidden>검색 결과가 없어요.<br><b>보풀 · 유막 · 행주</b> 또는 번호(<b>01·02·03</b>)로 다시 찾아보세요.</p>
+
+  <p class="pricenote">표시 가격은 2026년 12월 16~17일 확인 기준이며, 판매처 사정에 따라 달라질 수 있어요.</p>
+
+  <!-- ▼ 카드 밖으로 뺀 상세 설명 (아코디언) ▼ -->
+  <div class="section-head" id="tipsHead">이 꿀템의 비밀</div>
+  <div class="tips" id="tips">
+
+    <details class="tip" data-keywords="03 3 보풀 보풀제거 보풀제거기 충전식 필립스 니트 코트 스웨터 겨울">
+      <summary><span class="n">03</span> 충전식 보풀 제거기 <svg class="chev" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+      <div class="tipbody">
+        <p class="keyline">미세 안전망 · 충전식이라 건전지 교체 없이</p>
+        <ul class="secrets">
+          <li>손으로 뜯거나 면도기로 밀면 올이 풀려 몇 년 된 니트는 그대로 못 입게 됩니다.</li>
+          <li>회전 칼날이 겉에 뜬 보풀만 잘라내고, 미세 안전망이 옷감을 지켜 줍니다.</li>
+          <li>충전식이라 건전지 교체 없이, 몇 년 된 코트도 1분 만에 새 옷처럼 정리됩니다.</li>
+        </ul>
+      </div>
+    </details>
+
+    <details class="tip" data-keywords="02 2 유막 유막제거 유막제거티슈 티슈 차량 자동차 앞유리 와이퍼">
+      <summary><span class="n">02</span> 유막 제거 티슈 30매 <svg class="chev" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+      <div class="tipbody">
+        <p class="keyline">물 없이 한 장 · 앞유리부터 사이드미러까지 1분</p>
+        <ul class="secrets">
+          <li>비 오는 밤 마주 오는 차 불빛이 번져 보이는 건 와이퍼가 아니라, 유리에 눌어붙은 기름때(유막) 때문입니다.</li>
+          <li>와이퍼는 물만 밀어낼 뿐 유막은 벗겨내지 못하고, 일반 세정제로 닦아도 금방 다시 올라옵니다.</li>
+          <li>유막 제거 티슈 한 장이면 물 없이 앞유리부터 사이드미러까지 1분이면 끝납니다.</li>
+        </ul>
+      </div>
+    </details>
+
+    <details class="tip" data-keywords="01 1 행주 셀룰로오스 스웨덴 주방 윈프라이스 천연">
+      <summary><span class="n">01</span> 셀룰로오스 행주 5개 <svg class="chev" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+      <div class="tipbody">
+        <p class="keyline">물기 15배 흡수 · 마르면 돌처럼 굳어 세균 번식 0%</p>
+        <ul class="secrets">
+          <li>면 행주는 속이 빈 섬유 안에 물기가 고여, 하루만 지나도 쉰내가 납니다.</li>
+          <li>천연 셀룰로오스는 자기 무게의 15배까지 물을 단숨에 빨아들입니다.</li>
+          <li>마르면 돌처럼 딱딱하게 굳어서, 세균이 번식할 물기가 남지 않습니다.</li>
+        </ul>
+      </div>
+    </details>
+
+  </div>
+  <!-- ▲ 상세 설명 끝 ▲ -->
 
   <p class="next"><b>다음 편 예고</b> — 오늘 꿀템은 매일 한 개씩. 광고 문구 대신, 구조와 소재로만 골라 올립니다.</p>
 
@@ -430,6 +443,68 @@
   "url":"https://modelh.kr/itemsecret/",
   "description":"알고 보면 사게 되는 세상 모든 꿀템 — 모바일 상품 큐레이션"
 }
+</script>
+
+<script>
+(function(){
+  var q = document.getElementById('q');
+  if(!q) return;
+  var clearBtn = document.getElementById('qClear'),
+      items    = Array.prototype.slice.call(document.querySelectorAll('#grid .item')),
+      tips     = Array.prototype.slice.call(document.querySelectorAll('#tips .tip')),
+      empty    = document.getElementById('empty'),
+      cnt      = document.getElementById('cnt'),
+      tipsHead = document.getElementById('tipsHead'),
+      tipsWrap = document.getElementById('tips');
+
+  function norm(s){
+    return (s || '').toLowerCase()
+      .replace(/[\s\u00b7\u318d,.\-_()\/\[\]!?'"\u2018\u2019\u201c\u201d]/g, '');
+  }
+
+  function haystack(el, titleSel){
+    var t = el.querySelector(titleSel);
+    return norm((el.getAttribute('data-keywords') || '') + ' ' + (t ? t.textContent : ''));
+  }
+
+  var itemHay = items.map(function(el){ return haystack(el, '.ititle'); }),
+      tipHay  = tips.map(function(el){ return haystack(el, 'summary'); });
+
+  function apply(){
+    var key = norm(q.value), shown = 0;
+
+    items.forEach(function(el, i){
+      var hit = !key || itemHay[i].indexOf(key) > -1;
+      if(hit){ el.removeAttribute('hidden'); shown++; }
+      else { el.setAttribute('hidden', ''); }
+    });
+
+    var anyTip = false;
+    tips.forEach(function(el, i){
+      var hit = !key || tipHay[i].indexOf(key) > -1;
+      if(hit){ el.removeAttribute('hidden'); anyTip = true; }
+      else { el.setAttribute('hidden', ''); }
+    });
+
+    if(tipsHead) tipsHead.hidden = !anyTip;
+    if(tipsWrap) tipsWrap.hidden = !anyTip;
+    if(empty)    empty.hidden    = shown > 0;
+    if(cnt)      cnt.textContent = shown + '개';
+    if(clearBtn) clearBtn.hidden = q.value.length === 0;
+  }
+
+  q.addEventListener('input', apply);
+  q.addEventListener('search', apply);
+  q.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ q.value = ''; apply(); }
+  });
+  if(clearBtn){
+    clearBtn.addEventListener('click', function(){
+      q.value = ''; apply(); q.focus();
+    });
+  }
+  apply();
+})();
 </script>
 </body>
 </html>
