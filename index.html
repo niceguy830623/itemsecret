@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>오늘 꿀템 | 알고 보면 사게 되는 세상 모든 꿀템</title>
 <meta name="description" content="광고 없이, 실제로 써 보고 남는 물건만. 오늘 꿀템이 하루에 하나씩 골라 담는 모바일 큐레이션. 6호는 메리앤유 8온스급 후드 겨울 패딩(3만 원대·로켓배송), 5호는 크리스마스 무드 프로젝터 천장 무드등(1~2만 원대), 4호는 한일의료기 탄소열선 전기요 소형 67.5×180cm(1만 원대), 3호는 필립스 충전식 보풀 제거기, 2호는 유막 제거 티슈 30매(9,500원·로켓배송), 1호는 윈프라이스 천연 셀룰로오스 행주 5개(10,900원·로켓배송)입니다.">
-<meta name="theme-color" content="#0A111E">
+<meta name="theme-color" content="#FFC947">
 <link rel="canonical" href="https://modelh.kr/itemsecret/">
 
 <meta property="og:type" content="website">
@@ -25,296 +25,292 @@
 
 <style>
   :root{
-    --ink:#0A111E;
-    --ink-2:#0D1524;
-    --card:#121B2C;
-    --card-2:#0E1626;
-    --gold:#D4AF6A;
-    --gold-soft:#E8CE99;
-    --text:#F3F5F9;
-    --muted:#98A2B3;
-    --line:rgba(212,175,106,.22);
+    --bg:#FFFDF7;
+    --ink:#1C1917;
+    --ink-2:#292524;
+    --muted:#78716C;
+    --line:#F3E8D2;
+    --orange:#EA580C;
+    --orange-dark:#C2410C;
+    --orange-soft:#FFF7ED;
+    --orange-line:#FED7AA;
+    --gold:#FFC947;
+    --gold-soft:#FFE082;
+    --yellow-line:#FDE68A;
   }
   *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
   html{-webkit-text-size-adjust:100%}
   body{
     margin:0;
     font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,system-ui,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
-    color:var(--text);
-    background:
-      radial-gradient(120% 70% at 50% -10%, #17233A 0%, rgba(23,35,58,0) 62%),
-      linear-gradient(180deg,#0A111E 0%,#0A111E 55%,#080D17 100%);
-    background-attachment:fixed;
+    color:var(--ink);
+    background:var(--bg);
     line-height:1.6;
     word-break:keep-all;
     -webkit-font-smoothing:antialiased;
   }
   .wrap{max-width:640px;margin:0 auto;padding:0 18px}
 
-  /* ── 헤더 (모바일에서 낮게) ─────────────── */
-  header{padding:16px 0 12px;text-align:center}
-  .mark{height:42px;width:auto;margin:0 auto 8px;display:block}
-  .wordmark{margin:0;font-size:22px;font-weight:800;letter-spacing:-.02em;color:#fff}
-  .wordmark span{color:var(--gold)}
-  .latin{
-    margin:5px 0 0;font-size:9.5px;font-weight:600;letter-spacing:.3em;
-    color:var(--gold);text-transform:uppercase;
+  /* ── 히어로 (웜 옐로·오렌지 특가 강조형) ───────── */
+  .hero{
+    position:relative;overflow:hidden;
+    margin-top:18px;padding:18px 16px 16px;
+    border-radius:20px;
+    background:linear-gradient(135deg,#FFE082 0%,#FFC947 100%);
+    box-shadow:0 10px 26px rgba(234,179,8,.22);
   }
-  .slogan{
-    margin:8px auto 0;max-width:24em;
-    font-size:12px;font-weight:500;color:var(--muted);letter-spacing:-.01em;
+  .hero::after{
+    content:"";position:absolute;right:-46px;top:-56px;width:170px;height:170px;border-radius:50%;
+    background:radial-gradient(circle,rgba(255,255,255,.42) 0%,rgba(255,255,255,0) 68%);
+    pointer-events:none;
   }
-  .rule{
-    width:30px;height:2px;margin:12px auto 0;border-radius:2px;
-    background:linear-gradient(90deg,rgba(212,175,106,0),var(--gold),rgba(212,175,106,0));
+  .hero-top{position:relative;z-index:1;display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px}
+  .brand-pill{
+    flex:0 0 auto;display:inline-flex;align-items:center;gap:4px;
+    padding:5px 11px;border-radius:999px;
+    background:#1C1917;color:#FFE082;
+    font-size:13px;font-weight:900;letter-spacing:-.01em;line-height:1.3;
   }
+  .hero-live{font-size:12px;font-weight:800;color:#9A3412;letter-spacing:-.02em;white-space:nowrap}
+  .hero h1{
+    position:relative;z-index:1;
+    margin:0;font-size:23px;line-height:1.25;font-weight:900;letter-spacing:-.035em;color:#1C1917;
+  }
+  .hero-sub{
+    position:relative;z-index:1;
+    margin:6px 0 0;font-size:13px;font-weight:600;letter-spacing:-.02em;color:#44403C;
+  }
+  .hero-ctas{position:relative;z-index:1;display:flex;gap:8px;margin-top:13px}
+  .hero-cta{
+    display:flex;align-items:center;justify-content:center;text-align:center;
+    min-height:42px;padding:9px 5px;border-radius:11px;
+    font-size:11.5px;line-height:1.25;font-weight:800;letter-spacing:-.03em;
+    text-decoration:none;cursor:pointer;
+    transition:transform .15s ease, filter .15s ease, background .15s ease;
+  }
+  .hero-cta:active{transform:scale(.98)}
+  .hero-cta-dark{flex:1.14 1 0;background:#1C1917;color:#fff;box-shadow:0 6px 14px rgba(28,25,23,.22)}
+  .hero-cta-light{flex:1 1 0;background:rgba(255,255,255,.8);color:#1C1917;border:1px solid rgba(255,255,255,.72)}
+  @media (hover:hover){
+    .hero-cta-dark:hover{filter:brightness(1.22)}
+    .hero-cta-light:hover{background:#fff}
+  }
+  .quote-note{
+    margin:7px 3px 0;text-align:center;
+    font-size:9.5px;line-height:1.6;color:#A8A29E;letter-spacing:-.01em;
+  }
+
+  /* ── 실시간 검색창 (화이트 + 옐로 테두리) ───────── */
+  .search{position:relative;margin:14px 0 0}
+  .search .sicon{
+    position:absolute;left:13px;top:50%;transform:translateY(-50%);
+    color:#A8A29E;display:grid;place-items:center;pointer-events:none;
+  }
+  .search input{
+    width:100%;height:50px;padding:0 46px 0 41px;
+    border-radius:14px;
+    background:#FFFFFF;
+    border:1.5px solid var(--yellow-line);
+    color:var(--ink);
+    font:inherit;font-size:13.5px;font-weight:600;letter-spacing:-.01em;
+    -webkit-appearance:none;appearance:none;
+    box-shadow:0 2px 8px rgba(120,90,20,.05);
+    transition:border-color .15s ease, box-shadow .15s ease;
+  }
+  .search input::placeholder{color:#A8A29E;font-weight:500;font-size:12.5px}
+  .search input::-webkit-search-cancel-button,
+  .search input::-webkit-search-decoration{-webkit-appearance:none;appearance:none;display:none}
+  .search input:focus{
+    outline:none;border-color:#F5B82E;
+    box-shadow:0 0 0 3px rgba(253,230,138,.5);
+  }
+  .s-clear{
+    position:absolute;right:8px;top:50%;transform:translateY(-50%);
+    width:34px;height:34px;border-radius:50%;border:0;
+    background:#F5F5F4;color:#57534E;
+    font-size:17px;line-height:1;font-weight:700;
+    display:grid;place-items:center;cursor:pointer;
+    transition:background .15s ease;
+  }
+  .s-clear:active{background:#E7E5E4}
+  .s-clear[hidden]{display:none}
 
   /* ── 섹션 라벨 ───────────────────────── */
   .section-head{
     display:flex;align-items:center;gap:8px;
     margin:20px 2px 10px;
-    font-size:11.5px;font-weight:700;letter-spacing:.18em;color:rgba(212,175,106,.85);
+    font-size:11.5px;font-weight:800;letter-spacing:.16em;color:#B45309;
   }
   .section-head .cnt{
-    letter-spacing:0;font-size:11px;font-weight:700;color:#8B95A8;
-    padding:1px 7px;border-radius:999px;background:rgba(255,255,255,.06);
+    letter-spacing:0;font-size:11px;font-weight:800;color:#92400E;
+    padding:1px 7px;border-radius:999px;background:#FEF3C7;
   }
   .section-head[hidden]{display:none}
   .section-head::after{
-    content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--line),rgba(212,175,106,0));
+    content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--line),rgba(243,232,210,0));
   }
-
-  /* ── 이사·입주 무료견적 배너 ─────────── */
-  .quote{
-    display:flex;align-items:center;gap:12px;
-    margin:16px 0 0;padding:13px 14px;
-    border-radius:16px;text-decoration:none;
-    background:
-      radial-gradient(130% 150% at 100% 0%, rgba(212,175,106,.20) 0%, rgba(212,175,106,0) 58%),
-      linear-gradient(180deg,#152036 0%,#101A2B 100%);
-    border:1px solid rgba(212,175,106,.42);
-    box-shadow:0 12px 30px rgba(0,0,0,.38), inset 0 1px 0 rgba(255,255,255,.05);
-    transition:transform .15s ease, filter .15s ease;
-  }
-  .quote:active{transform:scale(.988)}
-  .quote .qico{
-    flex:0 0 auto;width:42px;height:42px;border-radius:13px;
-    display:grid;place-items:center;
-    background:linear-gradient(160deg,rgba(212,175,106,.26),rgba(212,175,106,.10));
-    border:1px solid rgba(212,175,106,.44);color:var(--gold-soft);
-  }
-  .quote .qbody{flex:1 1 auto;min-width:0}
-  .quote .qkicker{
-    display:block;font-size:10px;font-weight:800;letter-spacing:.12em;color:var(--gold);
-  }
-  .quote .qtitle{
-    display:block;margin-top:3px;
-    font-size:14px;line-height:1.4;font-weight:800;letter-spacing:-.02em;color:#fff;
-  }
-  .quote .qsub{
-    display:block;margin-top:4px;font-size:11px;line-height:1.45;color:#9BA6B8;letter-spacing:-.01em;
-  }
-  .quote .qarrow{flex:0 0 auto;color:var(--gold-soft);opacity:.9}
-  @media (hover:hover){ .quote:hover{filter:brightness(1.06)} }
-  .quote-note{
-    margin:6px 3px 0;text-align:center;
-    font-size:9.5px;line-height:1.6;color:#6E7889;letter-spacing:-.01em;
-  }
-
-  /* ── 실시간 검색창 ───────────────────── */
-  .search{position:relative;margin:14px 0 0}
-  .search .sicon{
-    position:absolute;left:13px;top:50%;transform:translateY(-50%);
-    color:#8B95A8;display:grid;place-items:center;pointer-events:none;
-  }
-  .search input{
-    width:100%;height:50px;padding:0 46px 0 41px;
-    border-radius:14px;
-    background:rgba(18,27,44,.9);
-    border:1px solid rgba(212,175,106,.28);
-    color:var(--text);
-    font:inherit;font-size:13.5px;font-weight:600;letter-spacing:-.01em;
-    -webkit-appearance:none;appearance:none;
-    transition:border-color .15s ease, box-shadow .15s ease;
-  }
-  .search input::placeholder{color:#727D90;font-weight:500;font-size:12.5px}
-  .search input::-webkit-search-cancel-button,
-  .search input::-webkit-search-decoration{-webkit-appearance:none;appearance:none;display:none}
-  .search input:focus{
-    outline:none;border-color:rgba(212,175,106,.72);
-    box-shadow:0 0 0 3px rgba(212,175,106,.14);
-  }
-  .s-clear{
-    position:absolute;right:8px;top:50%;transform:translateY(-50%);
-    width:34px;height:34px;border-radius:50%;border:0;
-    background:rgba(255,255,255,.09);color:#CCD4E0;
-    font-size:17px;line-height:1;font-weight:700;
-    display:grid;place-items:center;cursor:pointer;
-    transition:background .15s ease;
-  }
-  .s-clear:active{background:rgba(255,255,255,.18)}
-  .s-clear[hidden]{display:none}
 
   /* ── 2열 컴팩트 그리드 ───────────────── */
   .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:11px;margin:0}
   .item{
     display:flex;flex-direction:column;
     border-radius:16px;overflow:hidden;
-    background:linear-gradient(180deg,var(--card) 0%,var(--card-2) 100%);
-    border:1px solid rgba(212,175,106,.18);
-    box-shadow:0 10px 26px rgba(0,0,0,.42), inset 0 1px 0 rgba(255,255,255,.04);
+    background:#FFFFFF;
+    border:1px solid var(--line);
+    box-shadow:0 4px 14px rgba(120,90,20,.08);
+    scroll-margin-top:14px;
   }
   .item[hidden]{display:none}
-  .thumb{position:relative;display:block;aspect-ratio:1/1;overflow:hidden;background:#0B1220}
-  .thumb img{width:100%;height:100%;object-fit:cover;object-position:50% 38%;display:block}
-  .thumb::after{
-    content:"";position:absolute;inset:0;
-    background:linear-gradient(180deg,rgba(8,13,23,.30) 0%,rgba(10,17,30,0) 46%,rgba(14,22,38,.72) 100%);
+  .item.flash{animation:itemFlash 1.9s ease}
+  @keyframes itemFlash{
+    0%{box-shadow:0 0 0 0 rgba(234,88,12,.6),0 4px 14px rgba(120,90,20,.08)}
+    30%{box-shadow:0 0 0 5px rgba(234,88,12,.6),0 4px 14px rgba(120,90,20,.08)}
+    100%{box-shadow:0 0 0 0 rgba(234,88,12,0),0 4px 14px rgba(120,90,20,.08)}
   }
+  .thumb{position:relative;display:block;aspect-ratio:1/1;overflow:hidden;background:#FEF3C7}
+  .thumb img{width:100%;height:100%;object-fit:cover;object-position:50% 38%;display:block}
   .num{
     position:absolute;left:8px;top:8px;z-index:2;
     padding:3px 8px;border-radius:999px;
-    background:rgba(8,13,23,.78);border:1px solid rgba(212,175,106,.55);
-    -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
-    font-size:10.5px;font-weight:800;letter-spacing:.02em;
-    color:var(--gold-soft);font-variant-numeric:tabular-nums;
+    background:var(--orange);color:#fff;
+    font-size:11px;font-weight:800;letter-spacing:.02em;
+    font-variant-numeric:tabular-nums;
+    box-shadow:0 3px 8px rgba(234,88,12,.30);
   }
   .ibody{display:flex;flex-direction:column;flex:1 1 auto;padding:9px 10px 10px}
   .ititle{
-    margin:0;font-size:13px;line-height:1.38;font-weight:800;letter-spacing:-.02em;color:#fff;
+    margin:0;font-size:13px;line-height:1.38;font-weight:800;letter-spacing:-.02em;color:var(--ink);
     display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
     min-height:2.76em;
   }
   .imeta{
-    margin:5px 0 0;font-size:11px;font-weight:800;letter-spacing:-.01em;
-    color:var(--gold-soft);font-variant-numeric:tabular-nums;
+    margin:5px 0 0;font-size:11px;font-weight:700;letter-spacing:-.01em;
+    color:var(--orange);font-variant-numeric:tabular-nums;
     white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
   }
   .cta{
     margin-top:9px;display:flex;align-items:center;justify-content:center;
     height:38px;border-radius:11px;
-    background:linear-gradient(180deg,#EBCF97 0%,#D4AF6A 58%,#C29E58 100%);
-    color:#1A1408;text-decoration:none;
+    background:var(--orange);
+    color:#fff;text-decoration:none;
     font-size:12.5px;font-weight:800;letter-spacing:-.02em;
-    box-shadow:0 6px 16px rgba(212,175,106,.22), inset 0 1px 0 rgba(255,255,255,.42);
-    transition:transform .15s ease, filter .15s ease;
+    box-shadow:0 6px 14px rgba(234,88,12,.22);
+    transition:transform .15s ease, background .15s ease;
   }
-  .cta:active{transform:scale(.982)}
-  @media (hover:hover){ .cta:hover{filter:brightness(1.05)} }
+  .cta:active{transform:scale(.982);background:var(--orange-dark)}
+  @media (hover:hover){ .cta:hover{background:#DC4E08} }
   .alt{
     margin-top:6px;display:flex;align-items:center;justify-content:center;
-    height:26px;border-radius:9px;
-    border:1px solid rgba(255,255,255,.12);
-    color:#AEB8C8;text-decoration:none;
+    height:28px;border-radius:9px;
+    border:1px solid var(--orange-line);
+    background:var(--orange-soft);
+    color:var(--orange-dark);text-decoration:none;
     font-size:10.5px;font-weight:700;letter-spacing:-.01em;
-    transition:border-color .15s ease, color .15s ease;
+    transition:border-color .15s ease, background .15s ease;
   }
-  @media (hover:hover){ .alt:hover{border-color:rgba(212,175,106,.45);color:#DCE2EB} }
+  @media (hover:hover){ .alt:hover{background:#FFEDD5} }
 
   .empty{
     margin:12px 0 0;padding:22px 16px;text-align:center;
-    border-radius:14px;border:1px dashed rgba(212,175,106,.28);
-    background:rgba(18,27,44,.5);
-    font-size:12.5px;line-height:1.7;color:#9FA9BB;letter-spacing:-.01em;
+    border-radius:14px;border:1px dashed var(--yellow-line);
+    background:#FFFBEB;
+    font-size:12.5px;line-height:1.7;color:var(--muted);letter-spacing:-.01em;
   }
-  .empty b{color:var(--gold-soft);font-weight:800}
+  .empty b{color:#B45309;font-weight:800}
   .empty[hidden]{display:none}
 
-  .pricenote{margin:9px 2px 0;text-align:center;font-size:9.5px;line-height:1.6;color:#6B7587;letter-spacing:-.01em}
+  .pricenote{margin:9px 2px 0;text-align:center;font-size:9.5px;line-height:1.6;color:#A8A29E;letter-spacing:-.01em}
 
   /* ── 꿀팁(상세) 아코디언 ──────────────── */
   .tips{display:grid;gap:8px;margin:0}
   .tips[hidden]{display:none}
   .tip{
-    border-radius:14px;border:1px solid rgba(212,175,106,.16);
-    background:rgba(18,27,44,.55);
-    -webkit-backdrop-filter:blur(2px);backdrop-filter:blur(2px);
+    border-radius:14px;border:1px solid var(--line);
+    background:#FFFFFF;
+    box-shadow:0 2px 8px rgba(120,90,20,.05);
   }
   .tip[hidden]{display:none}
   .tip summary{
     cursor:pointer;list-style:none;
     display:flex;align-items:center;gap:8px;
     padding:12px 13px;
-    font-size:12.5px;font-weight:700;color:#DCE2EB;letter-spacing:-.01em;
+    font-size:12.5px;font-weight:700;color:var(--ink-2);letter-spacing:-.01em;
   }
   .tip summary::-webkit-details-marker{display:none}
-  .tip summary .n{color:var(--gold);font-weight:800;font-variant-numeric:tabular-nums}
-  .tip summary .chev{margin-left:auto;color:var(--gold-soft);opacity:.85;transition:transform .18s ease}
+  .tip summary .n{color:var(--orange);font-weight:800;font-variant-numeric:tabular-nums}
+  .tip summary .chev{margin-left:auto;color:#A8A29E;transition:transform .18s ease}
   details[open] summary .chev{transform:rotate(180deg)}
-  .tipbody{padding:0 13px 13px;border-top:1px solid rgba(255,255,255,.07);padding-top:11px}
-  .keyline{margin:0 0 9px;font-size:12px;font-weight:700;color:var(--gold-soft);letter-spacing:-.01em}
+  .tipbody{padding:0 13px 13px;border-top:1px solid #F5EEE0;padding-top:11px}
+  .keyline{margin:0 0 9px;font-size:12px;font-weight:700;color:var(--orange-dark);letter-spacing:-.01em}
   .secrets{list-style:none;margin:0;padding:0}
   .secrets li{
     position:relative;padding-left:20px;margin:0 0 8px;
-    font-size:12.5px;line-height:1.62;color:#C6CDDA;
+    font-size:12.5px;line-height:1.62;color:#44403C;
   }
   .secrets li:last-child{margin-bottom:0}
   .secrets li::before{
     content:"";position:absolute;left:2px;top:8px;
     width:6px;height:6px;border-radius:2px;transform:rotate(45deg);
-    background:linear-gradient(135deg,var(--gold-soft),var(--gold));
+    background:linear-gradient(135deg,#FB923C,var(--orange));
   }
 
   /* ── 하단 ───────────────────────────── */
   .next{
     margin:26px 2px 0;padding:15px 15px;
-    border-radius:16px;border:1px dashed rgba(212,175,106,.26);
-    background:rgba(18,27,44,.5);
-    font-size:12.5px;color:#9FA9BB;
+    border-radius:16px;border:1px dashed var(--yellow-line);
+    background:#FFFBEB;
+    font-size:12.5px;color:var(--muted);
   }
-  .next b{color:var(--gold-soft);font-weight:700}
-  footer{padding:28px 0 26px;text-align:center;font-size:11.5px;color:#6E7889}
-  footer .who{color:#98A2B3;font-weight:600}
-  footer a{color:#98A2B3;text-decoration:none;border-bottom:1px solid rgba(152,162,179,.35)}
+  .next b{color:#B45309;font-weight:700}
+  footer{padding:26px 0 26px;text-align:center;font-size:11.5px;color:#A8A29E}
+  footer .fmark{display:block;height:26px;width:auto;margin:0 auto 6px;opacity:.85}
+  footer .who{color:var(--muted);font-weight:700}
+  footer p{margin:6px 0 0}
+  footer a{color:var(--muted);text-decoration:none;border-bottom:1px solid rgba(120,113,108,.35)}
   footer .claim{
     margin:14px auto 0;max-width:26em;
-    font-size:10.5px;line-height:1.7;color:#697385;letter-spacing:-.01em;
+    font-size:10.5px;line-height:1.7;color:#A8A29E;letter-spacing:-.01em;
   }
 
   @media (min-width:430px){
     .grid{gap:12px}
     .ititle{font-size:13.5px}
     .ibody{padding:10px 11px 11px}
+    .hero h1{font-size:25px}
+    .hero-cta{font-size:12.5px;min-height:44px}
   }
   @media (min-width:560px){
     .grid{grid-template-columns:repeat(3,1fr)}
-    header{padding:34px 0 22px}
-    .mark{height:50px}
-    .wordmark{font-size:25px}
-    .slogan{font-size:13.5px}
-    .quote{margin-top:20px;padding:15px}
+    .hero{margin-top:24px;padding:22px 20px 20px}
+    .hero h1{font-size:28px}
+    .hero-sub{font-size:14px}
+    .hero-cta{min-height:46px;font-size:13px}
   }
-  @media (prefers-reduced-motion:reduce){*{transition:none!important}}
-  :focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:10px}
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+  :focus-visible{outline:2px solid var(--orange);outline-offset:3px;border-radius:10px}
 </style>
 </head>
 <body>
 
 <div class="wrap">
 
-  <header>
-    <!-- 로고 심볼: 아바타와 같은 골드 선물상자 + 열쇠구멍 (아바타에서 추출한 투명 PNG) -->
-    <img class="mark" src="./img/mark.png" width="300" height="308" alt="오늘 꿀템 로고">
-    <h1 class="wordmark">오늘 <span>꿀템</span></h1>
-    <p class="latin">Today's Hidden Gem</p>
-    <p class="slogan">알고 보면 사게 되는 세상 모든 꿀템</p>
-    <div class="rule"></div>
-  </header>
-
-  <!-- ▼ 이사·입주청소·커튼·인터넷 무료견적 (애드릭스 제휴) → modelh.kr/moving/ ▼ -->
-  <a class="quote" href="https://modelh.kr/moving/">
-    <span class="qico" aria-hidden="true">
-      <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5 12 3l9 6.5"/><path d="M5.5 11v9h13v-9"/><path d="M10 20v-5h4v5"/></svg>
-    </span>
-    <span class="qbody">
-      <span class="qkicker">이사·커튼 무료견적</span>
-      <span class="qtitle">이사·입주청소·커튼·인터넷 무료 견적 비교</span>
-      <span class="qsub">방문 견적 2~3곳을 한 번에 비교하고 골라보세요</span>
-    </span>
-    <svg class="qarrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
-  </a>
+  <!-- ▼ 히어로 (3안 웜 옐로·오렌지 특가 강조형) ▼ -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="hero-top">
+      <span class="brand-pill">🍯 오늘 꿀템</span>
+      <span class="hero-live">오늘의 특가 06번 업데이트!</span>
+    </div>
+    <h1 id="heroTitle">쇼츠 보고 오셨죠?<br>딱 그 제품 여기 있어요</h1>
+    <p class="hero-sub">번호만 누르면 쿠팡·네이버 최저가 바로 연결</p>
+    <div class="hero-ctas">
+      <a class="hero-cta hero-cta-dark" id="heroSpecial" href="#item-06">🔥 오늘 특가 06번 패딩 보기</a>
+      <!-- ▼ 이사·입주청소·커튼·인터넷 무료견적 (애드릭스 제휴) → modelh.kr/moving/ ▼ -->
+      <a class="hero-cta hero-cta-light" href="https://modelh.kr/moving/" target="_blank" rel="sponsored noopener">🏠 최저가 이사·커튼 비교</a>
+      <!-- ▲ 무료견적 링크 끝 ▲ -->
+    </div>
+  </section>
   <p class="quote-note">애드릭스 제휴 홍보로 소정의 수수료를 지급받습니다.</p>
-  <!-- ▲ 무료견적 배너 끝 ▲ -->
+  <!-- ▲ 히어로 끝 ▲ -->
 
   <!-- ▼ 실시간 검색: 번호(01·02·03) 또는 상품명·키워드로 카드 필터링 ▼ -->
   <div class="search" role="search">
@@ -322,7 +318,7 @@
       <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5 21 21"/></svg>
     </span>
     <label for="q" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap">번호 또는 상품명 검색</label>
-    <input id="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="번호 또는 상품명 검색 (예: 패딩, 무드등, 전기요)" aria-describedby="qhelp">
+    <input id="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="번호 또는 상품명 검색 (예: 06, 패딩)" aria-describedby="qhelp">
     <button class="s-clear" id="qClear" type="button" aria-label="검색어 지우기" hidden>&times;</button>
   </div>
   <p id="qhelp" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap">번호(01~06) 또는 상품명·키워드로 상품을 실시간으로 걸러 줍니다.</p>
@@ -334,7 +330,7 @@
   <div class="grid" id="grid" aria-live="polite">
 
     <!-- 6호: 메리앤유 도톰 후드 레이어드 8온스급 겨울 패딩 점퍼 — 쿠팡 파트너스 단축 링크, 네이버는 검색 URL -->
-    <article class="item" data-keywords="06 6 06호 6호 패딩 후드패딩 겨울패딩 메리앤유 아우터 빅사이즈 패딩점퍼 겨울 점퍼 푸퍼 숏푸퍼 숏패딩 짧은 크롭 후드집업 오트밀 면기모 기모 레이어드 8온스 온스 도톰 충전재 겨울옷">
+    <article class="item" id="item-06" data-keywords="06 6 06호 6호 패딩 후드패딩 겨울패딩 메리앤유 아우터 빅사이즈 패딩점퍼 겨울 점퍼 푸퍼 숏푸퍼 숏패딩 짧은 크롭 후드집업 오트밀 면기모 기모 레이어드 8온스 온스 도톰 충전재 겨울옷">
       <a class="thumb" href="https://link.coupang.com/a/jBizwmG4Cy" target="_blank" rel="sponsored nofollow noopener noreferrer" aria-label="6호 메리앤유 8온스급 후드 겨울 패딩, 쿠팡에서 보기">
         <span class="num">06</span>
         <img src="./img/06-padding.jpg?v=2" alt="현관 거울 앞에서 카키 숏 푸퍼 패딩과 오트밀 면 기모 후드집업을 레이어드해 입고 폰으로 찍은 착샷" width="1120" height="1120" loading="eager">
@@ -348,7 +344,7 @@
     </article>
 
     <!-- 5호: 크리스마스 무드 프로젝터 천장 무드등 — 쿠팡 파트너스 단축 링크, 네이버는 쇼핑커넥트 제휴 링크(2026-12-19) -->
-    <article class="item" data-keywords="05 5 05호 5호 무드등 무드 프로젝터 무드프로젝터 프로젝터 천장 크리스마스 빔 크리스마스무드등 천장무드등 은하수 별 우주 수면등 필름 회전 타이머 리모컨 겨울 연말 인테리어 소품">
+    <article class="item" id="item-05" data-keywords="05 5 05호 5호 무드등 무드 프로젝터 무드프로젝터 프로젝터 천장 크리스마스 빔 크리스마스무드등 천장무드등 은하수 별 우주 수면등 필름 회전 타이머 리모컨 겨울 연말 인테리어 소품">
       <a class="thumb" href="https://link.coupang.com/a/jBh7ngrO5A" target="_blank" rel="sponsored nofollow noopener noreferrer" aria-label="5호 크리스마스 무드 프로젝터 천장 무드등, 쿠팡에서 보기">
         <span class="num">05</span>
         <img src="./img/05-mood-projector.jpg?v=1" alt="방 천장 가득 크리스마스 산타·트리·눈꽃 무늬가 비쳐 돌아가는 무드 프로젝터 투영" width="1120" height="1120" loading="lazy">
@@ -362,7 +358,7 @@
     </article>
 
     <!-- 4호: 한일의료기 탄소열선 전기요(소형 67.5×180cm) — 쿠팡 파트너스 단축 링크, 네이버는 제휴 링크(2026-12-19) -->
-    <article class="item" data-keywords="04 4 04호 4호 탄소매트 탄소매트 전기요 전기장판 탄소열선 한일의료기 겨울 온열매트 온열 전기매트 소형 1인 소파 물세탁 접이">
+    <article class="item" id="item-04" data-keywords="04 4 04호 4호 탄소매트 탄소매트 전기요 전기장판 탄소열선 한일의료기 겨울 온열매트 온열 전기매트 소형 1인 소파 물세탁 접이">
       <a class="thumb" href="https://link.coupang.com/a/jzcmvLAG4q" target="_blank" rel="sponsored nofollow noopener noreferrer" aria-label="4호 한일의료기 탄소열선 전기요 소형 67.5×180cm, 쿠팡에서 보기">
         <span class="num">04</span>
         <img src="./img/04-carbon-mat.jpg?v=1" alt="38°C로 켜진 슬림 조절기를 손으로 누르는 회색 탄소열선 전기요 소형 매트" width="1120" height="1120" loading="lazy">
@@ -376,7 +372,7 @@
     </article>
 
     <!-- 3호: 충전식 보풀 제거기 — 쿠팡은 '필립스 충전식 보풀제거기' 검색 결과, 네이버는 제휴 링크(2026-12-19) -->
-    <article class="item" data-keywords="03 3 03호 3호 보풀 보풀제거 보풀제거기 충전식 필립스 니트 코트 스웨터 세탁 겨울 lint remover">
+    <article class="item" id="item-03" data-keywords="03 3 03호 3호 보풀 보풀제거 보풀제거기 충전식 필립스 니트 코트 스웨터 세탁 겨울 lint remover">
       <a class="thumb" href="https://link.coupang.com/a/jxVShD2hLU" target="_blank" rel="sponsored nofollow noopener noreferrer" aria-label="3호 충전식 보풀 제거기, 쿠팡에서 보기">
         <span class="num">03</span>
         <img src="./img/03-lint-remover.jpg?v=1" alt="충전식 보풀 제거기로 니트 소매의 보풀을 밀어내는 손" width="1120" height="1120" loading="lazy">
@@ -390,7 +386,7 @@
     </article>
 
     <!-- 2호: 유막 제거 티슈 — 네이버는 제휴 링크(2026-12-19) -->
-    <article class="item" data-keywords="02 2 02호 2호 유막 유막제거 유막제거티슈 티슈 차량 자동차 앞유리 와이퍼 30매 xl 야간안전">
+    <article class="item" id="item-02" data-keywords="02 2 02호 2호 유막 유막제거 유막제거티슈 티슈 차량 자동차 앞유리 와이퍼 30매 xl 야간안전">
       <a class="thumb" href="https://link.coupang.com/a/jxVO3sYEU0" target="_blank" rel="sponsored nofollow noopener noreferrer" aria-label="2호 유막 제거 티슈 30매, 쿠팡에서 보기">
         <span class="num">02</span>
         <img src="./img/02-oilfilm.jpg?v=1" alt="유막 낀 쪽은 불빛이 번지고 닦은 쪽은 맑게 보이는 앞유리 반반 비교" width="1120" height="1120" loading="lazy">
@@ -404,7 +400,7 @@
     </article>
 
     <!-- 1호: 윈프라이스 천연 셀룰로오스 행주 — 네이버 제휴 링크(2026-12-19) -->
-    <article class="item" data-keywords="01 1 01호 1호 행주 셀룰로오스 스웨덴 주방 윈프라이스 천연 수세미 설거지">
+    <article class="item" id="item-01" data-keywords="01 1 01호 1호 행주 셀룰로오스 스웨덴 주방 윈프라이스 천연 수세미 설거지">
       <a class="thumb" href="https://link.coupang.com/a/jr5hGbp2bs" target="_blank" rel="sponsored nofollow noopener noreferrer" aria-label="1호 윈프라이스 셀룰로오스 행주 5개, 쿠팡에서 보기">
         <span class="num">01</span>
         <img src="./img/01-cellulose.jpg?v=3" alt="마르면 딱딱하게 굳은 셀룰로오스 행주와 물에 불어 말랑해진 행주" width="1120" height="1120" loading="lazy">
@@ -509,10 +505,11 @@
   <p class="next"><b>다음 편 예고</b> — 오늘 꿀템은 매일 한 개씩. 광고 문구 대신, 구조와 소재로만 골라 올립니다.</p>
 
   <footer>
+    <img class="fmark" src="./img/mark.png" width="300" height="308" alt="" aria-hidden="true">
     <p class="who">오늘 꿀템 · Today's Hidden Gem</p>
     <p>인스타그램 <a href="https://www.instagram.com/itemsecret_daily/" target="_blank" rel="noopener">@itemsecret_daily</a></p>
     <p>© 2026 오늘 꿀템</p>
-    <p class="claim">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.<br>네이버 쇼핑커넥트 활동의 일환으로 일정 수수료를 지급받을 수 있습니다.</p>
+    <p class="claim">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.<br>네이버 쇼핑커넥트 활동의 일환으로 일정 수수료를 지급받을 수 있습니다.<br>애드릭스 제휴 홍보로 소정의 수수료를 지급받습니다.</p>
   </footer>
 
 </div>
@@ -587,6 +584,23 @@
     });
   }
   apply();
+
+  /* 히어로 '오늘 특가 06번 패딩 보기' → 06번 카드로 스크롤 + 하이라이트 */
+  var hero = document.getElementById('heroSpecial');
+  if(hero){
+    hero.addEventListener('click', function(e){
+      var target = document.getElementById('item-' + hero.getAttribute('href').replace('#item-', ''));
+      if(!target) return;
+      e.preventDefault();
+      if(q.value){ q.value = ''; apply(); }
+      if(target.hasAttribute('hidden')) target.removeAttribute('hidden');
+      target.classList.remove('flash');
+      void target.offsetWidth;
+      target.classList.add('flash');
+      target.scrollIntoView({behavior:'smooth', block:'center'});
+      setTimeout(function(){ target.classList.remove('flash'); }, 2000);
+    });
+  }
 })();
 </script>
 </body>
