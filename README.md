@@ -85,18 +85,20 @@
 - `main`에 푸시하면 GitHub Pages가 1~2분 안에 `https://modelh.kr/itemsecret/`에 반영합니다.
 - 반영 확인은 `curl -s https://modelh.kr/itemsecret/ | grep <바뀐 문구>`로 하고, 폰 화면(390×844) 스크린샷으로 눈으로 검수합니다.
 
-## 이사·커튼 무료견적 링크 (2026-12-16 추가 · 2026-12-19 히어로로 이동)
+## 이사·커튼 무료견적 링크 (2026-12-16 추가 · 2026-12-19 히어로 CTA + 그리드 카드)
 
-페이지 맨 위 히어로 오른쪽 CTA(`🏠 최저가 이사·커튼 비교`)가 `modelh.kr/moving/`으로 가는 링크입니다.
+`modelh.kr/moving/`으로 가는 링크가 두 곳에 있습니다(2026-12-19 사용자 확정: 상단 유지 + 그리드 카드 1장 추가).
 `@itemsecret_daily` 릴스 캡션이 "프로필 링크 누르셔서 맨 위 [이사·커튼 무료견적] 버튼"이라고 안내하므로,
-**이 링크는 눈에 띄는 맨 위 자리를 유지해야 합니다.**
+**상단 히어로 오른쪽 CTA는 눈에 띄는 맨 위 자리를 유지해야 합니다.**
 
-```html
-<!-- ▼ 이사·입주청소·커튼·인터넷 무료견적 (애드릭스 제휴) → modelh.kr/moving/ ▼ -->
-<a class="hero-cta hero-cta-light" href="https://modelh.kr/moving/" target="_blank" rel="sponsored noopener">🏠 최저가 이사·커튼 비교</a>
-```
+1. 히어로 오른쪽 CTA(`🏠 최저가 이사·커튼 비교`)
+   ```html
+   <!-- ▼ 이사·입주청소·커튼·인터넷 무료견적 (애드릭스 제휴) → modelh.kr/moving/ ▼ -->
+   <a class="hero-cta hero-cta-light" href="https://modelh.kr/moving/" target="_blank" rel="sponsored noopener">🏠 최저가 이사·커튼 비교</a>
+   ```
+2. 2열 그리드 맨 아래 전체 폭 카드 `.item.item-ad#item-ad-moving` — `이사·커튼·인터넷 무료 견적 비교` / `방문 견적 2~3곳을 한 번에 비교하고 골라보세요` / `견적 보기`. `grid-column:1/-1`로 두 열을 다 쓰고, `data-keywords`에 `이사 청소 커튼 인터넷 견적`이 있어 검색창에 `이사`를 치면 이 카드만 남습니다. 검색 결과 개수(`#cnt`)는 상품 카드(01~06)만 셉니다.
 
-- 링크 자체가 애드릭스 제휴 홍보이므로 히어로 바로 아래 `.quote-note`와 푸터 `.claim`에 `애드릭스 제휴 홍보로 소정의 수수료를 지급받습니다.`를 둡니다(이동한 `modelh.kr/moving/` 페이지에도 같은 고지가 있습니다).
+- 링크가 애드릭스 제휴 홍보이므로 히어로 바로 아래 `.quote-note`와 푸터 `.claim`에 `애드릭스 제휴 홍보로 소정의 수수료를 지급받습니다.`를 둡니다(이동한 `modelh.kr/moving/` 페이지에도 같은 고지가 있습니다).
 - 쿠팡 파트너스 고지와는 별개 프로그램이므로 푸터의 쿠팡 문구는 그대로 둡니다.
 
 ## 꼭 지켜야 하는 것

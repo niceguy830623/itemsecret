@@ -210,6 +210,39 @@
   }
   @media (hover:hover){ .alt:hover{background:#FFEDD5} }
 
+  /* ── 그리드 안 이사·커튼 무료견적 카드 (애드릭스 제휴) ── */
+  .item-ad{
+    grid-column:1/-1;
+    flex-direction:row;align-items:center;gap:11px;
+    padding:13px;
+    background:linear-gradient(135deg,#FFF7ED 0%,#FFEFD6 100%);
+    border:1px solid var(--orange-line);
+    box-shadow:0 4px 14px rgba(234,88,12,.10);
+    text-decoration:none;color:var(--ink);
+    transition:transform .15s ease, filter .15s ease;
+  }
+  .item-ad:active{transform:scale(.988)}
+  @media (hover:hover){ .item-ad:hover{filter:brightness(1.02)} }
+  .ad-ico{
+    flex:0 0 auto;width:42px;height:42px;border-radius:13px;
+    display:grid;place-items:center;
+    background:#FFEDD5;border:1px solid var(--orange-line);color:var(--orange);
+  }
+  .ad-body{flex:1 1 auto;min-width:0;display:block}
+  .ad-kicker{display:block;font-size:9.5px;font-weight:800;letter-spacing:.06em;color:var(--orange-dark)}
+  .ititle.ad-title{
+    display:block;min-height:0;margin-top:2px;
+    font-size:13.5px;line-height:1.35;font-weight:800;letter-spacing:-.02em;color:var(--ink);
+    -webkit-line-clamp:unset;overflow:visible;
+  }
+  .ad-sub{display:block;margin-top:2px;font-size:10.5px;line-height:1.45;color:var(--muted);letter-spacing:-.01em}
+  .ad-go{
+    flex:0 0 auto;display:inline-flex;align-items:center;gap:2px;
+    padding:8px 10px;border-radius:999px;
+    background:#1C1917;color:#FFE082;
+    font-size:11px;font-weight:800;letter-spacing:-.02em;white-space:nowrap;
+  }
+
   .empty{
     margin:12px 0 0;padding:22px 16px;text-align:center;
     border-radius:14px;border:1px dashed var(--yellow-line);
@@ -413,6 +446,22 @@
       </div>
     </article>
 
+    <!-- ▼ 이사·입주청소·커튼·인터넷 무료견적 카드 (애드릭스 제휴) → modelh.kr/moving/ ▼ -->
+    <a class="item item-ad" id="item-ad-moving" href="https://modelh.kr/moving/" target="_blank" rel="sponsored noopener" data-keywords="이사 입주청소 청소 커튼 블라인드 인터넷 견적 무료견적 비교 이사스토리 다이사 모두이사 애드릭스">
+      <span class="ad-ico" aria-hidden="true">
+        <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5 12 3l9 6.5"/><path d="M5.5 11v9h13v-9"/><path d="M10 20v-5h4v5"/></svg>
+      </span>
+      <span class="ad-body">
+        <span class="ad-kicker">이사·커튼 무료견적 · 애드릭스 제휴</span>
+        <span class="ititle ad-title">이사·커튼·인터넷 무료 견적 비교</span>
+        <span class="ad-sub">방문 견적 2~3곳을 한 번에 비교하고 골라보세요</span>
+      </span>
+      <span class="ad-go">견적 보기
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+      </span>
+    </a>
+    <!-- ▲ 무료견적 카드 끝 ▲ -->
+
   </div>
   <!-- ▲ 그리드 끝 ▲ -->
 
@@ -551,11 +600,14 @@
       tipHay  = tips.map(function(el){ return haystack(el, 'summary'); });
 
   function apply(){
-    var key = norm(q.value), shown = 0;
+    var key = norm(q.value), shown = 0, shownProducts = 0;
 
     items.forEach(function(el, i){
       var hit = !key || itemHay[i].indexOf(key) > -1;
-      if(hit){ el.removeAttribute('hidden'); shown++; }
+      if(hit){
+        el.removeAttribute('hidden'); shown++;
+        if(!el.classList.contains('item-ad')) shownProducts++;
+      }
       else { el.setAttribute('hidden', ''); }
     });
 
@@ -569,7 +621,7 @@
     if(tipsHead) tipsHead.hidden = !anyTip;
     if(tipsWrap) tipsWrap.hidden = !anyTip;
     if(empty)    empty.hidden    = shown > 0;
-    if(cnt)      cnt.textContent = shown + '개';
+    if(cnt)      cnt.textContent = shownProducts + '개';
     if(clearBtn) clearBtn.hidden = q.value.length === 0;
   }
 
