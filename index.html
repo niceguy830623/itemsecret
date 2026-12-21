@@ -34,6 +34,12 @@
     --orange-dark:#C2410C;
     --orange-soft:#FFF7ED;
     --orange-line:#FED7AA;
+    --naver:#00A84D;
+    --naver-dark:#008C40;
+    --naver-hover:#019A47;
+    --naver-soft:#F3FDF7;
+    --naver-line:#A7E8C2;
+    --naver-ink:#028A3F;
     --gold:#FFC947;
     --gold-soft:#FFE082;
     --yellow-line:#FDE68A;
@@ -196,19 +202,28 @@
     .imeta-09 span{display:block}
     .imeta-09 span + span::before{content:none}
   }
+  /* 버튼 그룹: 카드 하단 고정 + 1버튼/2버튼 카드의 버튼 영역 높이를 같게 맞춤(38 + 6 + 28 = 72px) */
+  .iactions{
+    margin-top:auto;display:flex;flex-direction:column;gap:6px;
+    min-height:72px;
+  }
   .cta{
-    margin-top:auto;display:flex;align-items:center;justify-content:center;
+    display:flex;align-items:center;justify-content:center;
     height:38px;border-radius:11px;
     background:var(--orange);
     color:#fff;text-decoration:none;
     font-size:12.5px;font-weight:800;letter-spacing:-.02em;
     box-shadow:0 6px 14px rgba(234,88,12,.22);
-    transition:transform .15s ease, background .15s ease;
+    transition:transform .15s ease, background .15s ease, box-shadow .15s ease;
   }
   .cta:active{transform:scale(.982);background:var(--orange-dark)}
   @media (hover:hover){ .cta:hover{background:#DC4E08} }
+  /* 네이버 쇼핑커넥트 메인 CTA = 네이버 그린 / 쿠팡 CTA는 기존 오렌지 유지 */
+  .cta-naver{background:var(--naver);box-shadow:0 6px 14px rgba(0,168,77,.24)}
+  .cta-naver:active{background:var(--naver-dark)}
+  @media (hover:hover){ .cta-naver:hover{background:var(--naver-hover)} }
   .alt{
-    margin-top:6px;display:flex;align-items:center;justify-content:center;
+    display:flex;align-items:center;justify-content:center;
     height:28px;border-radius:9px;
     border:1px solid var(--orange-line);
     background:var(--orange-soft);
@@ -217,6 +232,11 @@
     transition:border-color .15s ease, background .15s ease;
   }
   @media (hover:hover){ .alt:hover{background:#FFEDD5} }
+  /* 네이버 보조 버튼 = 연한 그린 테두리 + 진한 그린 글자 */
+  .alt-naver{border-color:var(--naver-line);background:var(--naver-soft);color:var(--naver-ink)}
+  @media (hover:hover){ .alt-naver:hover{background:#E6F8EE;border-color:#86DBAE} }
+  /* 버튼이 하나뿐인 카드도 버튼 영역(72px) 안에서 버튼을 맨 위에 두어, 같은 줄의 2버튼 카드와 메인 버튼 윗선·아랫선이 나란히 맞음 */
+  .iactions .cta:only-child{height:38px}
 
   /* ── 그리드 안 이사·커튼 무료견적 카드 (애드릭스 제휴) ── */
   .item-ad{
@@ -379,8 +399,10 @@
       <div class="ibody">
         <h2 class="ititle">미닉스 무설치 식기세척기 PRO</h2>
         <p class="imeta imeta-10"><span>30만 원대 · 무설치</span><span>55도 열풍건조 · 리뷰 5,000건+</span></p>
-        <a class="cta" href="https://link.coupang.com/a/jEMdM4oUns" target="_blank" rel="sponsored nofollow noopener noreferrer">쿠팡에서 보기</a>
-        <a class="alt" href="https://naver.me/xNpIxnHK" target="_blank" rel="sponsored nofollow noopener noreferrer">네이버에서 보기</a>
+        <div class="iactions">
+          <a class="cta" href="https://link.coupang.com/a/jEMdM4oUns" target="_blank" rel="sponsored nofollow noopener noreferrer">쿠팡에서 보기</a>
+          <a class="alt alt-naver" href="https://naver.me/xNpIxnHK" target="_blank" rel="sponsored nofollow noopener noreferrer">네이버에서 보기</a>
+        </div>
       </div>
     </article>
 
@@ -393,8 +415,10 @@
       <div class="ibody">
         <h2 class="ititle">모다모다 원스텝 이지 커버 버블 샴푸</h2>
         <p class="imeta imeta-09"><span>2만 원대~ · 신제품</span><span>4-FREE · 200ml</span></p>
-        <a class="cta" href="https://naver.me/FUiE6slK" target="_blank" rel="sponsored nofollow noopener noreferrer">네이버에서 보기</a>
-        <a class="alt" href="https://link.coupang.com/a/jEJdCRBkD6" target="_blank" rel="sponsored nofollow noopener noreferrer">쿠팡에서 보기</a>
+        <div class="iactions">
+          <a class="cta cta-naver" href="https://naver.me/FUiE6slK" target="_blank" rel="sponsored nofollow noopener noreferrer">네이버에서 보기</a>
+          <a class="alt" href="https://link.coupang.com/a/jEJdCRBkD6" target="_blank" rel="sponsored nofollow noopener noreferrer">쿠팡에서 보기</a>
+        </div>
       </div>
     </article>
 
@@ -407,7 +431,9 @@
       <div class="ibody">
         <h2 class="ititle">스카이 핏 AI 스마트 글라스 A1</h2>
         <p class="imeta">12만 원대 · 국내 정식 · 1년 AS</p>
-        <a class="cta" href="https://naver.me/xhPUvr0A" target="_blank" rel="sponsored nofollow noopener noreferrer">네이버에서 보기</a>
+        <div class="iactions">
+          <a class="cta cta-naver" href="https://naver.me/xhPUvr0A" target="_blank" rel="sponsored nofollow noopener noreferrer">네이버에서 보기</a>
+        </div>
       </div>
     </article>
 
@@ -420,7 +446,9 @@
       <div class="ibody">
         <h2 class="ititle">레이밴 메타 3세대 · 국내 정식</h2>
         <p class="imeta">74만 원대~ · 공식 총판 정품</p>
-        <a class="cta" href="https://link.coupang.com/a/jB33NZgn3A" target="_blank" rel="sponsored nofollow noopener noreferrer">쿠팡에서 보기</a>
+        <div class="iactions">
+          <a class="cta" href="https://link.coupang.com/a/jB33NZgn3A" target="_blank" rel="sponsored nofollow noopener noreferrer">쿠팡에서 보기</a>
+        </div>
       </div>
     </article>
 
@@ -433,7 +461,9 @@
       <div class="ibody">
         <h2 class="ititle">메리앤유 8온스급 후드 겨울 패딩</h2>
         <p class="imeta">3만 원대 · 로켓배송</p>
-        <a class="cta" href="https://link.coupang.com/a/jBizwmG4Cy" target="_blank" rel="sponsored nofollow noopener noreferrer">쿠팡에서 보기</a>
+        <div class="iactions">
+          <a class="cta" href="https://link.coupang.com/a/jBizwmG4Cy" target="_blank" rel="sponsored nofollow noopener noreferrer">쿠팡에서 보기</a>
+        </div>
       </div>
     </article>
 
@@ -446,8 +476,10 @@
       <div class="ibody">
         <h2 class="ititle">크리스마스 무드 프로젝터 천장 무드등</h2>
         <p class="imeta">1~2만 원대 · 무료배송</p>
-        <a class="cta" href="https://link.coupang.com/a/jBh7ngrO5A" target="_blank" rel="sponsored nofollow noopener noreferrer">쿠팡에서 보기</a>
-        <a class="alt" href="https://naver.me/GFsJlAbZ" target="_blank" rel="sponsored nofollow noopener noreferrer">네이버에서 보기</a>
+        <div class="iactions">
+          <a class="cta" href="https://link.coupang.com/a/jBh7ngrO5A" target="_blank" rel="sponsored nofollow noopener noreferrer">쿠팡에서 보기</a>
+          <a class="alt alt-naver" href="https://naver.me/GFsJlAbZ" target="_blank" rel="sponsored nofollow noopener noreferrer">네이버에서 보기</a>
+        </div>
       </div>
     </article>
 
@@ -460,8 +492,10 @@
       <div class="ibody">
         <h2 class="ititle">한일의료기 탄소열선 전기요 소형</h2>
         <p class="imeta">1만 원대 (소형)</p>
-        <a class="cta" href="https://link.coupang.com/a/jzcmvLAG4q" target="_blank" rel="sponsored nofollow noopener noreferrer">쿠팡에서 보기</a>
-        <a class="alt" href="https://naver.me/5LQ24urK" target="_blank" rel="sponsored nofollow noopener noreferrer">네이버에서 보기</a>
+        <div class="iactions">
+          <a class="cta" href="https://link.coupang.com/a/jzcmvLAG4q" target="_blank" rel="sponsored nofollow noopener noreferrer">쿠팡에서 보기</a>
+          <a class="alt alt-naver" href="https://naver.me/5LQ24urK" target="_blank" rel="sponsored nofollow noopener noreferrer">네이버에서 보기</a>
+        </div>
       </div>
     </article>
 
@@ -474,8 +508,10 @@
       <div class="ibody">
         <h2 class="ititle">필립스 충전식 보풀 제거기</h2>
         <p class="imeta">모델별 비교</p>
-        <a class="cta" href="https://link.coupang.com/a/jxVShD2hLU" target="_blank" rel="sponsored nofollow noopener noreferrer">쿠팡에서 보기</a>
-        <a class="alt" href="https://naver.me/FDcr9RWb" target="_blank" rel="sponsored nofollow noopener noreferrer">네이버에서 보기</a>
+        <div class="iactions">
+          <a class="cta" href="https://link.coupang.com/a/jxVShD2hLU" target="_blank" rel="sponsored nofollow noopener noreferrer">쿠팡에서 보기</a>
+          <a class="alt alt-naver" href="https://naver.me/FDcr9RWb" target="_blank" rel="sponsored nofollow noopener noreferrer">네이버에서 보기</a>
+        </div>
       </div>
     </article>
 
@@ -488,8 +524,10 @@
       <div class="ibody">
         <h2 class="ititle">차량 유막 제거 티슈 30매</h2>
         <p class="imeta">9,500원 · 로켓배송</p>
-        <a class="cta" href="https://link.coupang.com/a/jxVO3sYEU0" target="_blank" rel="sponsored nofollow noopener noreferrer">쿠팡에서 보기</a>
-        <a class="alt" href="https://naver.me/5Gc27h9h" target="_blank" rel="sponsored nofollow noopener noreferrer">네이버에서 보기</a>
+        <div class="iactions">
+          <a class="cta" href="https://link.coupang.com/a/jxVO3sYEU0" target="_blank" rel="sponsored nofollow noopener noreferrer">쿠팡에서 보기</a>
+          <a class="alt alt-naver" href="https://naver.me/5Gc27h9h" target="_blank" rel="sponsored nofollow noopener noreferrer">네이버에서 보기</a>
+        </div>
       </div>
     </article>
 
@@ -502,8 +540,10 @@
       <div class="ibody">
         <h2 class="ititle">윈프라이스 셀룰로오스 행주 5개</h2>
         <p class="imeta">10,900원 · 로켓배송</p>
-        <a class="cta" href="https://link.coupang.com/a/jr5hGbp2bs" target="_blank" rel="sponsored nofollow noopener noreferrer">쿠팡에서 보기</a>
-        <a class="alt" href="https://naver.me/FVFRbfHI" target="_blank" rel="sponsored nofollow noopener noreferrer">네이버에서 보기</a>
+        <div class="iactions">
+          <a class="cta" href="https://link.coupang.com/a/jr5hGbp2bs" target="_blank" rel="sponsored nofollow noopener noreferrer">쿠팡에서 보기</a>
+          <a class="alt alt-naver" href="https://naver.me/FVFRbfHI" target="_blank" rel="sponsored nofollow noopener noreferrer">네이버에서 보기</a>
+        </div>
       </div>
     </article>
 
