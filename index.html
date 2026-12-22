@@ -60,6 +60,19 @@
   }
   .wrap{max-width:640px;margin:0 auto;padding:0 18px}
 
+  /* ── 맨 상단 제휴 고지 ───────────────────── */
+  .disclosure{
+    background:#FFF8E6;
+    border-bottom:1px solid #F2E3BC;
+    color:#7A5B10;
+    font-size:12px;
+    line-height:1.5;
+    letter-spacing:-0.005em;
+    padding:9px 18px calc(9px + env(safe-area-inset-top));
+    text-align:center;
+  }
+  .disclosure b{font-weight:700}
+
   /* ── 히어로 (웜 옐로·오렌지 특가 강조형) ───────── */
   .hero{
     position:relative;overflow:hidden;
@@ -365,6 +378,8 @@
 </head>
 <body>
 
+<div class="disclosure">이 페이지는 <b>쿠팡 파트너스</b>·네이버·애드릭스 제휴로 수수료를 받습니다.</div>
+
 <div class="wrap">
 
   <!-- ▼ 히어로 (3안 웜 옐로·오렌지 특가 강조형) ▼ -->
@@ -382,7 +397,6 @@
       <!-- ▲ 무료견적 링크 끝 ▲ -->
     </div>
   </section>
-  <p class="quote-note">애드릭스 제휴 홍보로 소정의 수수료를 지급받습니다.</p>
   <!-- ▲ 히어로 끝 ▲ -->
 
   <!-- ▼ 실시간 검색: 번호(01·02·03) 또는 상품명·키워드로 카드 필터링 ▼ -->
